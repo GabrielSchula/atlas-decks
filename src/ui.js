@@ -11,6 +11,25 @@ function deckKind(deck) {
   return deck.theme === 'red' ? 'fumble' : 'hit';
 }
 
+/** Cartas com texto longo: diminui a letra em passos até os quatro efeitos caberem sem rolar. */
+function fitFront(list) {
+  const card = list.parentElement;
+  const win = list.ownerDocument.defaultView;
+  const tooTall = () => {
+    const gap = parseFloat(win.getComputedStyle(list).rowGap) || 0;
+    const rows = [...list.children];
+    const need = rows.reduce((sum, row) => sum + row.scrollHeight + 2, 0) + gap * Math.max(0, rows.length - 1);
+    return need > list.clientHeight;
+  };
+  card.classList.add('ad-measuring');
+  card.removeAttribute('data-dense');
+  for (const level of ['1', '2', '3', '4']) {
+    if (!tooTall()) break;
+    card.setAttribute('data-dense', level);
+  }
+  card.classList.remove('ad-measuring');
+}
+
 function prefersLessMotion(win) {
   return !!win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
@@ -182,6 +201,7 @@ function openDeckStage(container, deck, host, options = {}) {
     spark.style.setProperty('--t', `${0.55 + Math.random() * 0.5}s`);
   }
 
+  let frontList = null;
   const fillFront = (entry) => {
     front.replaceChildren();
     el('div', 'ad-front-shine', null, front);
@@ -200,6 +220,8 @@ function openDeckStage(container, deck, host, options = {}) {
       el('p', 'ad-front-effect-text', e.text, row);
     }
     el('div', 'ad-front-foot', deck.name, front);
+    frontList = list;
+    fitFront(list);
   };
 
   let phase = 'ready';
@@ -221,7 +243,7 @@ function openDeckStage(container, deck, host, options = {}) {
     stage.setAttribute('aria-label', `${deck.name}: ${DeckEngine.effect(deck, entry).title}`);
     stage.classList.add('ad-pulling');
     if (fresh) count.textContent = countText();
-    later(900, () => stage.classList.add('ad-flipped'));
+    later(900, () => { if (frontList) fitFront(frontList); stage.classList.add('ad-flipped'); });
     later(1500, () => { stage.classList.add('ad-shown'); phase = 'shown'; });
   };
   pile.addEventListener('click', (event) => {

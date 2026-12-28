@@ -1,0 +1,1119 @@
+{
+  "schemaVersion": 1,
+  "id": "critical-fumbles-en",
+  "name": "Critical Fumbles",
+  "subtitle": "Open critical fumble deck for PF2e (CC0)",
+  "theme": "red",
+  "categories": [
+    {
+      "id": "melee",
+      "name": "Melee"
+    },
+    {
+      "id": "ranged",
+      "name": "Ranged"
+    },
+    {
+      "id": "unarmed",
+      "name": "Unarmed"
+    },
+    {
+      "id": "magic",
+      "name": "Spell"
+    }
+  ],
+  "cards": [
+    {
+      "id": "f01",
+      "effects": {
+        "melee": {
+          "title": "Butterfingers",
+          "text": "You drop the weapon you attacked with in your space."
+        },
+        "ranged": {
+          "title": "Dropped Ammunition",
+          "text": "You drop your ammunition: your next reload with this weapon takes an extra Interact action."
+        },
+        "unarmed": {
+          "title": "Stubbed Fingers",
+          "text": "You take 1d4 bludgeoning damage and are enfeebled 1 until the end of your next turn."
+        },
+        "magic": {
+          "title": "Fizzle",
+          "text": "You are stupefied 1 until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f02",
+      "effects": {
+        "melee": {
+          "title": "Overextended",
+          "text": "You are off-guard until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Awkward Stance",
+          "text": "You are off-guard until the start of your next turn."
+        },
+        "unarmed": {
+          "title": "Wide Open",
+          "text": "You are off-guard until the start of your next turn."
+        },
+        "magic": {
+          "title": "Distracted Casting",
+          "text": "You are off-guard until the start of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f03",
+      "effects": {
+        "melee": {
+          "title": "Slipped",
+          "text": "You fall prone."
+        },
+        "ranged": {
+          "title": "Tripped Over Your Feet",
+          "text": "You fall prone."
+        },
+        "unarmed": {
+          "title": "Lost Your Footing",
+          "text": "You fall prone."
+        },
+        "magic": {
+          "title": "Recoil",
+          "text": "The magic kicks back: you are pushed 5 feet away from the target and fall prone."
+        }
+      }
+    },
+    {
+      "id": "f04",
+      "effects": {
+        "melee": {
+          "title": "Hit an Ally",
+          "text": "Your attack hits an ally adjacent to you or the target (GM's choice), if any, dealing normal damage."
+        },
+        "ranged": {
+          "title": "Friendly Fire",
+          "text": "Make the same attack against an ally within 10 feet of the target, if any. It deals normal damage on a hit."
+        },
+        "unarmed": {
+          "title": "Elbowed an Ally",
+          "text": "An ally adjacent to you, if any, takes damage equal to your unarmed attack's damage die."
+        },
+        "magic": {
+          "title": "Misdirected",
+          "text": "The spell hits an ally within 10 feet of the target (GM's choice), if any, as if you had hit it."
+        }
+      }
+    },
+    {
+      "id": "f05",
+      "effects": {
+        "melee": {
+          "title": "Twisted Wrist",
+          "text": "You are enfeebled 1 until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Bowstring Snap",
+          "text": "You take 1d4 slashing damage and are clumsy 1 until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Jammed Knuckles",
+          "text": "You are enfeebled 1 until the end of your next turn."
+        },
+        "magic": {
+          "title": "Burned Hands",
+          "text": "You take 1d6 damage of the spell's type and are clumsy 1 until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f06",
+      "effects": {
+        "melee": {
+          "title": "Stuck Weapon",
+          "text": "Your weapon gets stuck in the floor, a wall or the target's gear. You need an Interact action to free it before you can Strike with it again."
+        },
+        "ranged": {
+          "title": "Jammed",
+          "text": "Your weapon jams. You need an Interact action to clear it before you can Strike with it again."
+        },
+        "unarmed": {
+          "title": "Caught",
+          "text": "The target catches your limb: you are grabbed by the target until the end of your next turn or until you Escape."
+        },
+        "magic": {
+          "title": "Tangled Threads",
+          "text": "Your next spell this turn costs 1 extra action to cast."
+        }
+      }
+    },
+    {
+      "id": "f07",
+      "effects": {
+        "melee": {
+          "title": "Off Balance",
+          "text": "You are off-guard and can't use reactions until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Fumbled Draw",
+          "text": "You can't use reactions until the start of your next turn."
+        },
+        "unarmed": {
+          "title": "Overcommitted",
+          "text": "You can't use reactions until the start of your next turn."
+        },
+        "magic": {
+          "title": "Drained Focus",
+          "text": "You can't use reactions until the start of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f08",
+      "effects": {
+        "melee": {
+          "title": "Bad Angle",
+          "text": "You take a –2 circumstance penalty to your next attack roll this turn."
+        },
+        "ranged": {
+          "title": "Lost Your Aim",
+          "text": "You take a –2 circumstance penalty to ranged attack rolls until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Sloppy Form",
+          "text": "You take a –2 circumstance penalty to attack rolls until the end of your turn."
+        },
+        "magic": {
+          "title": "Scrambled Formula",
+          "text": "You take a –2 circumstance penalty to spell attack rolls until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f09",
+      "effects": {
+        "melee": {
+          "title": "Lost Grip",
+          "text": "Your weapon flies 10 feet away in a random direction."
+        },
+        "ranged": {
+          "title": "Fumbled Quiver",
+          "text": "You spill your ammunition: 1d4 pieces are lost, and your next reload takes an extra Interact action."
+        },
+        "unarmed": {
+          "title": "Overbalanced",
+          "text": "You stumble 5 feet in a random direction. This movement doesn't trigger reactions."
+        },
+        "magic": {
+          "title": "Dropped Focus",
+          "text": "You drop your focus, scroll, wand or other held item used for the spell."
+        }
+      }
+    },
+    {
+      "id": "f10",
+      "effects": {
+        "melee": {
+          "title": "Pulled Muscle",
+          "text": "You are clumsy 1 for 1 minute."
+        },
+        "ranged": {
+          "title": "Strained Arm",
+          "text": "You are enfeebled 1 for 1 minute."
+        },
+        "unarmed": {
+          "title": "Sprained Ankle",
+          "text": "You take a –10-foot circumstance penalty to your Speeds for 1 minute."
+        },
+        "magic": {
+          "title": "Migraine",
+          "text": "You are stupefied 1 for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "f11",
+      "effects": {
+        "melee": {
+          "title": "Self-Inflicted Cut",
+          "text": "You hit yourself: roll the weapon's damage dice and take that damage."
+        },
+        "ranged": {
+          "title": "Ricochet Back",
+          "text": "The shot ricochets: you take damage equal to the weapon's damage dice."
+        },
+        "unarmed": {
+          "title": "Punched a Wall",
+          "text": "You take damage equal to your unarmed attack's damage die plus your Strength modifier."
+        },
+        "magic": {
+          "title": "Backfire",
+          "text": "The spell targets you instead, but you take half damage and no other effects."
+        }
+      }
+    },
+    {
+      "id": "f12",
+      "effects": {
+        "melee": {
+          "title": "Telegraphed",
+          "text": "The target gains a +2 circumstance bonus to AC against your attacks until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Revealed Position",
+          "text": "If you were hidden or undetected, you become observed. Otherwise, you are off-guard until the start of your next turn."
+        },
+        "unarmed": {
+          "title": "Read Like a Book",
+          "text": "The target gains a +2 circumstance bonus to AC against your unarmed attacks until the end of your next turn."
+        },
+        "magic": {
+          "title": "Glowing Hands",
+          "text": "You shed bright light in a 20-foot radius and can't be concealed or hidden until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f13",
+      "effects": {
+        "melee": {
+          "title": "Spun Around",
+          "text": "You turn the wrong way: you are off-guard to all creatures until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Blinded by Glare",
+          "text": "You are dazzled until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Dust in the Eyes",
+          "text": "You are dazzled until the end of your next turn."
+        },
+        "magic": {
+          "title": "Flash in the Face",
+          "text": "You are blinded until the start of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f14",
+      "effects": {
+        "melee": {
+          "title": "Weapon Damaged",
+          "text": "Your weapon takes damage equal to its own damage dice (Hardness applies)."
+        },
+        "ranged": {
+          "title": "Cracked Limb",
+          "text": "Your weapon takes 2d6 damage (Hardness applies)."
+        },
+        "unarmed": {
+          "title": "Bruised Knuckles",
+          "text": "You take 1d6 bludgeoning damage."
+        },
+        "magic": {
+          "title": "Focus Overload",
+          "text": "Your focus or wand takes 2d6 damage (Hardness applies). If you used none, you take 1d6 force damage."
+        }
+      }
+    },
+    {
+      "id": "f15",
+      "effects": {
+        "melee": {
+          "title": "Exhausting Swing",
+          "text": "You are fatigued until you rest for 10 minutes."
+        },
+        "ranged": {
+          "title": "Arm Cramp",
+          "text": "You are clumsy 1 until you rest for 10 minutes."
+        },
+        "unarmed": {
+          "title": "Winded",
+          "text": "You are fatigued until you rest for 10 minutes."
+        },
+        "magic": {
+          "title": "Arcane Exhaustion",
+          "text": "You are fatigued until you rest for 10 minutes."
+        }
+      }
+    },
+    {
+      "id": "f16",
+      "effects": {
+        "melee": {
+          "title": "Wild Swing",
+          "text": "You Stride 5 feet toward the target or in the direction of your swing (GM's choice). This movement triggers reactions as normal."
+        },
+        "ranged": {
+          "title": "Overdrawn",
+          "text": "You can't Strike with this weapon again until the start of your next turn."
+        },
+        "unarmed": {
+          "title": "Tangled Limbs",
+          "text": "You are clumsy 1 and off-guard until the start of your next turn."
+        },
+        "magic": {
+          "title": "Lingering Gesture",
+          "text": "You can't Cast a Spell again until the start of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f17",
+      "effects": {
+        "melee": {
+          "title": "Shaken Confidence",
+          "text": "You are frightened 1."
+        },
+        "ranged": {
+          "title": "Doubt",
+          "text": "You are frightened 1."
+        },
+        "unarmed": {
+          "title": "Humiliated",
+          "text": "You are frightened 1, and the target can attempt to Demoralize you as a free action."
+        },
+        "magic": {
+          "title": "Glimpse Beyond",
+          "text": "You are frightened 2."
+        }
+      }
+    },
+    {
+      "id": "f18",
+      "effects": {
+        "melee": {
+          "title": "Opening for the Enemy",
+          "text": "The target can make a Strike against you as a reaction."
+        },
+        "ranged": {
+          "title": "Point-Blank Mistake",
+          "text": "If an enemy is adjacent to you, it can make a Strike against you as a reaction."
+        },
+        "unarmed": {
+          "title": "Counterpunch",
+          "text": "The target can make a Strike against you as a reaction."
+        },
+        "magic": {
+          "title": "Opened Guard",
+          "text": "An enemy within reach of you can make a Strike against you as a reaction."
+        }
+      }
+    },
+    {
+      "id": "f19",
+      "effects": {
+        "melee": {
+          "title": "Armor Strap Broken",
+          "text": "Your armor slips: you are clumsy 1 until you spend an Interact action to fix it."
+        },
+        "ranged": {
+          "title": "Snagged Cloak",
+          "text": "You are immobilized until you spend an Interact action to free yourself."
+        },
+        "unarmed": {
+          "title": "Torn Wraps",
+          "text": "Your hand wrappings or gloves come loose: you take a –1 circumstance penalty to unarmed attacks until you spend an Interact action to fix them."
+        },
+        "magic": {
+          "title": "Spilled Components",
+          "text": "You drop your material component pouch or another held item of the GM's choice."
+        }
+      }
+    },
+    {
+      "id": "f20",
+      "effects": {
+        "melee": {
+          "title": "Wrenched Shoulder",
+          "text": "You are enfeebled 1 until you receive healing."
+        },
+        "ranged": {
+          "title": "Bad Release",
+          "text": "You are clumsy 1 until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Broken Finger",
+          "text": "You take a –2 circumstance penalty to unarmed attacks until you receive healing."
+        },
+        "magic": {
+          "title": "Seared Mind",
+          "text": "You are stupefied 1 until you receive healing or rest for 10 minutes."
+        }
+      }
+    },
+    {
+      "id": "f21",
+      "effects": {
+        "melee": {
+          "title": "Momentum Carries You",
+          "text": "You move 5 feet past the target into an open space, if possible. This movement triggers reactions as normal."
+        },
+        "ranged": {
+          "title": "Stepped Back",
+          "text": "You Step back as you shoot and fall prone if the space behind you is difficult terrain."
+        },
+        "unarmed": {
+          "title": "Overcommitted Charge",
+          "text": "You fall prone in a space adjacent to the target."
+        },
+        "magic": {
+          "title": "Pulled by the Spell",
+          "text": "The magic tugs you 5 feet toward the target. This movement triggers reactions as normal."
+        }
+      }
+    },
+    {
+      "id": "f22",
+      "effects": {
+        "melee": {
+          "title": "Dull Edge",
+          "text": "Your weapon deals 1 less damage per die until you spend 10 minutes caring for it."
+        },
+        "ranged": {
+          "title": "Warped String",
+          "text": "You take a –1 circumstance penalty to attack rolls with this weapon until you spend 10 minutes fixing it."
+        },
+        "unarmed": {
+          "title": "Sore Hands",
+          "text": "Your unarmed attacks deal 1 less damage per die until you rest for 10 minutes."
+        },
+        "magic": {
+          "title": "Frayed Weave",
+          "text": "You take a –1 circumstance penalty to spell attack rolls until you rest for 10 minutes."
+        }
+      }
+    },
+    {
+      "id": "f23",
+      "effects": {
+        "melee": {
+          "title": "Ringing Ears",
+          "text": "Your weapon clangs off armor: you are deafened until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Powder Flash",
+          "text": "You are dazzled and deafened until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Headbutt Gone Wrong",
+          "text": "You are stupefied 1 and dazzled until the end of your next turn."
+        },
+        "magic": {
+          "title": "Thunderous Misfire",
+          "text": "You and each creature adjacent to you are deafened until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f24",
+      "effects": {
+        "melee": {
+          "title": "Dazed by the Miss",
+          "text": "You are stunned 1."
+        },
+        "ranged": {
+          "title": "Hesitation",
+          "text": "You are slowed 1 until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Knocked Silly",
+          "text": "You are stunned 1."
+        },
+        "magic": {
+          "title": "Mind Blank",
+          "text": "You are stunned 1."
+        }
+      }
+    },
+    {
+      "id": "f25",
+      "effects": {
+        "melee": {
+          "title": "Hit the Ground",
+          "text": "Your weapon strikes the ground. The square in front of you becomes difficult terrain from debris until cleared."
+        },
+        "ranged": {
+          "title": "Ruined Ammunition",
+          "text": "Your next 1d4 pieces of ammunition are ruined."
+        },
+        "unarmed": {
+          "title": "Kicked Up Dirt",
+          "text": "You and the target are dazzled until the end of your turn."
+        },
+        "magic": {
+          "title": "Wild Surge",
+          "text": "A 5-foot burst centered on a random square within 10 feet of you fills with harmless sparks; creatures in it, including you, are dazzled until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f26",
+      "effects": {
+        "melee": {
+          "title": "Tangled in Gear",
+          "text": "You are clumsy 1 until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Fingers Caught",
+          "text": "You take 1d4 slashing damage."
+        },
+        "unarmed": {
+          "title": "Stumble",
+          "text": "You are off-guard until the end of your turn."
+        },
+        "magic": {
+          "title": "Sputter",
+          "text": "You take 1d4 damage of the spell's type."
+        }
+      }
+    },
+    {
+      "id": "f27",
+      "effects": {
+        "melee": {
+          "title": "Cut Yourself",
+          "text": "You take 1d4 persistent bleed damage."
+        },
+        "ranged": {
+          "title": "String Slap",
+          "text": "You take 1d4 persistent bleed damage."
+        },
+        "unarmed": {
+          "title": "Split Knuckle",
+          "text": "You take 1d4 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Burning Residue",
+          "text": "You take 1d4 persistent damage of the spell's type (fire if it has no type)."
+        }
+      }
+    },
+    {
+      "id": "f28",
+      "effects": {
+        "melee": {
+          "title": "Overswing",
+          "text": "You are off-guard and take a –2 circumstance penalty to Reflex saves until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Unsteady Aim",
+          "text": "You are clumsy 1 until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Off Your Feet",
+          "text": "You are off-guard until the start of your next turn and take a –5-foot circumstance penalty to your Speeds until the end of your next turn."
+        },
+        "magic": {
+          "title": "Mental Static",
+          "text": "You take a –2 status penalty to Will saves until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f29",
+      "effects": {
+        "melee": {
+          "title": "Disarmed",
+          "text": "The target can make a Disarm check against you as a free action, using its Athletics modifier."
+        },
+        "ranged": {
+          "title": "Arrow Caught",
+          "text": "The target or an adjacent enemy can catch or deflect the ammunition. You can't reuse it."
+        },
+        "unarmed": {
+          "title": "Thrown",
+          "text": "The target can attempt to Trip you as a free action."
+        },
+        "magic": {
+          "title": "Spell Turned",
+          "text": "The target can make a Strike against you as a reaction; on a hit, it also deals 1d6 damage of your spell's type."
+        }
+      }
+    },
+    {
+      "id": "f30",
+      "effects": {
+        "melee": {
+          "title": "Weapon Snapped",
+          "text": "Your weapon becomes broken unless it's magical or made of a precious material; in that case, it takes 2d6 damage (Hardness applies)."
+        },
+        "ranged": {
+          "title": "Limb Cracked",
+          "text": "Your weapon becomes broken unless it's magical or made of a precious material; in that case, it takes 2d6 damage (Hardness applies)."
+        },
+        "unarmed": {
+          "title": "Broken Hand",
+          "text": "You take a –2 circumstance penalty to unarmed attacks and are enfeebled 1 until you receive healing."
+        },
+        "magic": {
+          "title": "Burned-Out Focus",
+          "text": "Your focus, wand or staff takes 3d6 damage (Hardness applies). If you used none, you are stupefied 2 until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f31",
+      "effects": {
+        "melee": {
+          "title": "Shield Tangle",
+          "text": "If you hold a shield, you can't Raise a Shield until the start of your next turn. Otherwise, you are off-guard until then."
+        },
+        "ranged": {
+          "title": "Fouled Line of Fire",
+          "text": "You take a –2 circumstance penalty to ranged attacks against targets other than this one until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Locked Up",
+          "text": "The target grabs you as a free action unless you succeed at a Reflex save against its Athletics DC."
+        },
+        "magic": {
+          "title": "Sealed Lips",
+          "text": "You can't Cast a Spell with verbal components until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f32",
+      "effects": {
+        "melee": {
+          "title": "Clumsy Recovery",
+          "text": "You are clumsy 1 until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Lost Sight",
+          "text": "You lose track of the target: it is concealed from you until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Rolled Ankle",
+          "text": "You take a –10-foot circumstance penalty to your Speeds until the end of your next turn."
+        },
+        "magic": {
+          "title": "Clouded Sight",
+          "text": "You are dazzled for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "f33",
+      "effects": {
+        "melee": {
+          "title": "Hilt to the Face",
+          "text": "You take 1d6 bludgeoning damage and are dazzled until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Kickback",
+          "text": "You take 1d6 bludgeoning damage and fall prone."
+        },
+        "unarmed": {
+          "title": "Bad Landing",
+          "text": "You take 1d6 bludgeoning damage and fall prone."
+        },
+        "magic": {
+          "title": "Arcane Feedback",
+          "text": "You take 1d6 force damage per rank of the spell (maximum 5d6)."
+        }
+      }
+    },
+    {
+      "id": "f34",
+      "effects": {
+        "melee": {
+          "title": "Distracted",
+          "text": "You take a –2 status penalty to Perception until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Looked Away",
+          "text": "You are off-guard to the target until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Lost in the Brawl",
+          "text": "You are off-guard to creatures other than the target until the start of your next turn."
+        },
+        "magic": {
+          "title": "Echoing Words",
+          "text": "You are fascinated by your own spell's echo until the end of your turn."
+        }
+      }
+    },
+    {
+      "id": "f35",
+      "effects": {
+        "melee": {
+          "title": "Wrong End",
+          "text": "You hit yourself with the haft or the flat of the weapon: take bludgeoning damage equal to one weapon damage die."
+        },
+        "ranged": {
+          "title": "Arrow Through the Hat",
+          "text": "Your shot goes up and comes down near you: you take 1d6 piercing damage."
+        },
+        "unarmed": {
+          "title": "Bit Your Tongue",
+          "text": "You take 1d4 damage and can't speak until the end of your next turn."
+        },
+        "magic": {
+          "title": "Mispronounced",
+          "text": "The spell creates a harmless, embarrassing effect, and you are frightened 1."
+        }
+      }
+    },
+    {
+      "id": "f36",
+      "effects": {
+        "melee": {
+          "title": "Spent",
+          "text": "You are slowed 1 for 1 round."
+        },
+        "ranged": {
+          "title": "Fumbling Reload",
+          "text": "Your next reload this turn or next takes 1 extra action."
+        },
+        "unarmed": {
+          "title": "Gasping",
+          "text": "You are slowed 1 for 1 round."
+        },
+        "magic": {
+          "title": "Mana Drain",
+          "text": "You are slowed 1 for 1 round."
+        }
+      }
+    },
+    {
+      "id": "f37",
+      "effects": {
+        "melee": {
+          "title": "Weapon Flung",
+          "text": "Your weapon flies 2d4 × 5 feet away in a direction the GM chooses."
+        },
+        "ranged": {
+          "title": "Ammunition Spill",
+          "text": "You drop all your loose ammunition in your space. Picking it up takes an Interact action."
+        },
+        "unarmed": {
+          "title": "Lost Grip on Gear",
+          "text": "You drop one held item of the GM's choice."
+        },
+        "magic": {
+          "title": "Scroll Smudged",
+          "text": "If you cast from a scroll, it's consumed with no effect. Otherwise, you drop one held item of the GM's choice."
+        }
+      }
+    },
+    {
+      "id": "f38",
+      "effects": {
+        "melee": {
+          "title": "Ally in the Way",
+          "text": "An adjacent ally, if any, is off-guard until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Startled Ally",
+          "text": "An ally within 10 feet of the target, if any, is frightened 1."
+        },
+        "unarmed": {
+          "title": "Tangled with an Ally",
+          "text": "You and an adjacent ally, if any, fall prone."
+        },
+        "magic": {
+          "title": "Spell Splash",
+          "text": "Each ally adjacent to you, if any, takes 1d6 damage of the spell's type."
+        }
+      }
+    },
+    {
+      "id": "f39",
+      "effects": {
+        "melee": {
+          "title": "Turned Ankle",
+          "text": "You fall prone and take a –5-foot circumstance penalty to your Speeds for 1 minute."
+        },
+        "ranged": {
+          "title": "Tripped on Debris",
+          "text": "You fall prone."
+        },
+        "unarmed": {
+          "title": "Pulled Groin",
+          "text": "You take a –10-foot circumstance penalty to your Speeds until you receive healing."
+        },
+        "magic": {
+          "title": "Levitation Hiccup",
+          "text": "You float 5 feet up and drift down at the end of your turn, falling prone."
+        }
+      }
+    },
+    {
+      "id": "f40",
+      "effects": {
+        "melee": {
+          "title": "Rattled",
+          "text": "You are frightened 1 and can't reduce it below 1 until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Lost Nerve",
+          "text": "You are frightened 1."
+        },
+        "unarmed": {
+          "title": "Pain Shock",
+          "text": "You are sickened 1."
+        },
+        "magic": {
+          "title": "Whispers",
+          "text": "You are frightened 1 and stupefied 1 until the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "f41",
+      "effects": {
+        "melee": {
+          "title": "Nicked Yourself",
+          "text": "You take damage equal to the weapon's damage die."
+        },
+        "ranged": {
+          "title": "Splinters",
+          "text": "You take 1d4 piercing damage."
+        },
+        "unarmed": {
+          "title": "Scraped",
+          "text": "You take 1d4 slashing damage."
+        },
+        "magic": {
+          "title": "Static Shock",
+          "text": "You take 1d4 electricity damage."
+        }
+      }
+    },
+    {
+      "id": "f42",
+      "effects": {
+        "melee": {
+          "title": "Gear Spill",
+          "text": "Your belt pouch opens: one random consumable falls into your space."
+        },
+        "ranged": {
+          "title": "Quiver Tipped",
+          "text": "Your quiver or ammunition pouch spills: 1d6 pieces of ammunition fall into your space."
+        },
+        "unarmed": {
+          "title": "Loose Pack",
+          "text": "Your backpack strap breaks: the pack falls into your space."
+        },
+        "magic": {
+          "title": "Spilled Reagents",
+          "text": "One random consumable you carry is ruined."
+        }
+      }
+    },
+    {
+      "id": "f43",
+      "effects": {
+        "melee": {
+          "title": "Out of Reach",
+          "text": "Until the end of your next turn, you can't make melee Strikes against the target unless you first Step."
+        },
+        "ranged": {
+          "title": "Shot Wide",
+          "text": "Your next ranged Strike this turn takes a –2 circumstance penalty."
+        },
+        "unarmed": {
+          "title": "Overreached",
+          "text": "You are off-guard until the end of your turn."
+        },
+        "magic": {
+          "title": "Dissipated",
+          "text": "Your next spell attack this turn takes a –2 circumstance penalty."
+        }
+      }
+    },
+    {
+      "id": "f44",
+      "effects": {
+        "melee": {
+          "title": "Heavy Arms",
+          "text": "You are enfeebled 1 until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Shaking Hands",
+          "text": "You are clumsy 1 until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Drained",
+          "text": "You are drained 1."
+        },
+        "magic": {
+          "title": "Life Siphon Reversed",
+          "text": "You are drained 1."
+        }
+      }
+    },
+    {
+      "id": "f45",
+      "effects": {
+        "melee": {
+          "title": "Kicked Your Own Shin",
+          "text": "You take 1d6 bludgeoning damage and are off-guard until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Smoke in the Eyes",
+          "text": "You are dazzled until the end of your next turn."
+        },
+        "unarmed": {
+          "title": "Wrong Foot",
+          "text": "You fall prone."
+        },
+        "magic": {
+          "title": "Smoldering Robes",
+          "text": "You take 1d6 persistent fire damage."
+        }
+      }
+    },
+    {
+      "id": "f46",
+      "effects": {
+        "melee": {
+          "title": "Lost Rhythm",
+          "text": "You can't use actions with the press trait until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Wasted Shot",
+          "text": "This attack counts as two attacks for your multiple attack penalty."
+        },
+        "unarmed": {
+          "title": "Gassed",
+          "text": "This attack counts as two attacks for your multiple attack penalty."
+        },
+        "magic": {
+          "title": "Overspent",
+          "text": "This attack counts as two attacks for your multiple attack penalty."
+        }
+      }
+    },
+    {
+      "id": "f47",
+      "effects": {
+        "melee": {
+          "title": "Flailing",
+          "text": "Each creature adjacent to you, ally or enemy, takes 1d4 damage of your weapon's type."
+        },
+        "ranged": {
+          "title": "Stray Shot",
+          "text": "The shot hits a random creature within 30 feet of the target, other than the target, dealing normal damage."
+        },
+        "unarmed": {
+          "title": "Whiff and Spin",
+          "text": "You spin around: each creature adjacent to you is off-guard to you, and you are off-guard to them, until the start of your next turn."
+        },
+        "magic": {
+          "title": "Wild Magic",
+          "text": "The spell hits a random creature within 30 feet of the target (it could be you), dealing normal damage."
+        }
+      }
+    },
+    {
+      "id": "f48",
+      "effects": {
+        "melee": {
+          "title": "Exposed Flank",
+          "text": "Enemies flanking you gain a +1 circumstance bonus to attack rolls against you until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Silhouetted",
+          "text": "Until the start of your next turn, ranged attacks against you gain a +1 circumstance bonus."
+        },
+        "unarmed": {
+          "title": "Off the Line",
+          "text": "You are off-guard until the start of your next turn."
+        },
+        "magic": {
+          "title": "Mark of Failure",
+          "text": "Until the start of your next turn, enemies gain a +1 circumstance bonus to attack rolls against you."
+        }
+      }
+    },
+    {
+      "id": "f49",
+      "effects": {
+        "melee": {
+          "title": "Catastrophic Miss",
+          "text": "You fall prone, drop your weapon and are off-guard until the start of your next turn."
+        },
+        "ranged": {
+          "title": "Weapon Explodes",
+          "text": "Your weapon takes 3d6 damage (Hardness applies), and you take 1d6 damage."
+        },
+        "unarmed": {
+          "title": "Total Collapse",
+          "text": "You fall prone and are stunned 1."
+        },
+        "magic": {
+          "title": "Magical Overload",
+          "text": "You take 2d6 force damage and are stunned 1."
+        }
+      }
+    },
+    {
+      "id": "f50",
+      "effects": {
+        "melee": {
+          "title": "Clumsy Feint",
+          "text": "The target gains a +1 circumstance bonus to AC against you until the end of your next turn."
+        },
+        "ranged": {
+          "title": "Predictable Pattern",
+          "text": "The target gains a +1 circumstance bonus to AC against your ranged attacks until the end of the encounter."
+        },
+        "unarmed": {
+          "title": "Learned Your Style",
+          "text": "The target gains a +1 circumstance bonus to AC against your unarmed attacks until the end of the encounter."
+        },
+        "magic": {
+          "title": "Ward Awakened",
+          "text": "The target gains a +1 status bonus to saves against your spells until the end of the encounter."
+        }
+      }
+    },
+    {
+      "id": "f51",
+      "effects": {
+        "melee": {
+          "title": "Close Call",
+          "text": "No extra effect, but you are off-guard until the end of your turn."
+        },
+        "ranged": {
+          "title": "Near Miss",
+          "text": "No extra effect, but you can't Strike with this weapon again this turn."
+        },
+        "unarmed": {
+          "title": "Shake It Off",
+          "text": "No extra effect, but you can't use reactions until the start of your next turn."
+        },
+        "magic": {
+          "title": "Fizzled Harmlessly",
+          "text": "No extra effect, but you are stupefied 1 until the end of your turn."
+        }
+      }
+    },
+    {
+      "id": "f52",
+      "effects": {
+        "melee": {
+          "title": "Legendary Blunder",
+          "text": "You hit yourself with the weapon: take normal damage, fall prone and drop the weapon."
+        },
+        "ranged": {
+          "title": "Legendary Misfire",
+          "text": "The shot hits you: take normal damage, and the weapon jams until you spend an Interact action to clear it."
+        },
+        "unarmed": {
+          "title": "Legendary Pratfall",
+          "text": "You fall prone, are stunned 1 and take 1d6 bludgeoning damage."
+        },
+        "magic": {
+          "title": "Legendary Backlash",
+          "text": "The spell affects you as if you were its target, with a basic save if it has one."
+        }
+      }
+    }
+  ]
+}

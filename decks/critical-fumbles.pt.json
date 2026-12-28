@@ -1,0 +1,1119 @@
+{
+  "schemaVersion": 1,
+  "id": "critical-fumbles-pt",
+  "name": "Falhas Críticas",
+  "subtitle": "Baralho aberto de falhas críticas para PF2e (CC0)",
+  "theme": "red",
+  "categories": [
+    {
+      "id": "melee",
+      "name": "Corpo a corpo"
+    },
+    {
+      "id": "ranged",
+      "name": "À distância"
+    },
+    {
+      "id": "unarmed",
+      "name": "Desarmado"
+    },
+    {
+      "id": "magic",
+      "name": "Magia"
+    }
+  ],
+  "cards": [
+    {
+      "id": "f01",
+      "effects": {
+        "melee": {
+          "title": "Mão Furada",
+          "text": "Você deixa cair a arma do ataque no seu espaço."
+        },
+        "ranged": {
+          "title": "Munição no Chão",
+          "text": "Você deixa cair a munição: a próxima recarga desta arma leva uma ação de Interagir a mais."
+        },
+        "unarmed": {
+          "title": "Dedos Torcidos",
+          "text": "Você sofre 1d4 de dano contundente e fica enfraquecido 1 até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Chiado",
+          "text": "Você fica estupefato 1 até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f02",
+      "effects": {
+        "melee": {
+          "title": "Esticou Demais",
+          "text": "Você fica desprevenido até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Postura Torta",
+          "text": "Você fica desprevenido até o início do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Guarda Aberta",
+          "text": "Você fica desprevenido até o início do seu próximo turno."
+        },
+        "magic": {
+          "title": "Conjuração Distraída",
+          "text": "Você fica desprevenido até o início do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f03",
+      "effects": {
+        "melee": {
+          "title": "Escorregou",
+          "text": "Você fica prostrado."
+        },
+        "ranged": {
+          "title": "Tropeçou nos Pés",
+          "text": "Você fica prostrado."
+        },
+        "unarmed": {
+          "title": "Perdeu o Apoio",
+          "text": "Você fica prostrado."
+        },
+        "magic": {
+          "title": "Coice",
+          "text": "A magia dá um coice: você é empurrado 5 ft para longe do alvo e fica prostrado."
+        }
+      }
+    },
+    {
+      "id": "f04",
+      "effects": {
+        "melee": {
+          "title": "Acertou um Aliado",
+          "text": "O seu ataque acerta um aliado adjacente a você ou ao alvo (escolha do Mestre), se houver, causando dano normal."
+        },
+        "ranged": {
+          "title": "Fogo Amigo",
+          "text": "Faça o mesmo ataque contra um aliado a até 10 ft do alvo, se houver. Ele causa dano normal se acertar."
+        },
+        "unarmed": {
+          "title": "Cotovelada no Aliado",
+          "text": "Um aliado adjacente a você, se houver, sofre dano igual ao dado de dano do seu ataque desarmado."
+        },
+        "magic": {
+          "title": "Desviada",
+          "text": "A magia acerta um aliado a até 10 ft do alvo (escolha do Mestre), se houver, como se você o tivesse acertado."
+        }
+      }
+    },
+    {
+      "id": "f05",
+      "effects": {
+        "melee": {
+          "title": "Pulso Torcido",
+          "text": "Você fica enfraquecido 1 até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Corda Estalou",
+          "text": "Você sofre 1d4 de dano cortante e fica desajeitado 1 até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Dedos Esmagados",
+          "text": "Você fica enfraquecido 1 até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Mãos Queimadas",
+          "text": "Você sofre 1d6 de dano do tipo da magia e fica desajeitado 1 até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f06",
+      "effects": {
+        "melee": {
+          "title": "Arma Presa",
+          "text": "A sua arma fica presa no chão, numa parede ou no equipamento do alvo. Você precisa de uma ação de Interagir para soltá-la antes de Golpear com ela de novo."
+        },
+        "ranged": {
+          "title": "Emperrou",
+          "text": "A sua arma emperra. Você precisa de uma ação de Interagir para destravá-la antes de Golpear com ela de novo."
+        },
+        "unarmed": {
+          "title": "Pego",
+          "text": "O alvo segura o seu membro: você fica agarrado por ele até o fim do seu próximo turno ou até Escapar."
+        },
+        "magic": {
+          "title": "Fios Embaraçados",
+          "text": "A próxima magia que você conjurar neste turno custa 1 ação a mais."
+        }
+      }
+    },
+    {
+      "id": "f07",
+      "effects": {
+        "melee": {
+          "title": "Desequilibrado",
+          "text": "Você fica desprevenido e não pode usar reações até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Saque Atrapalhado",
+          "text": "Você não pode usar reações até o início do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Exagerou no Impulso",
+          "text": "Você não pode usar reações até o início do seu próximo turno."
+        },
+        "magic": {
+          "title": "Foco Esvaziado",
+          "text": "Você não pode usar reações até o início do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f08",
+      "effects": {
+        "melee": {
+          "title": "Ângulo Ruim",
+          "text": "Você sofre –2 de penalidade de circunstância na próxima jogada de ataque neste turno."
+        },
+        "ranged": {
+          "title": "Perdeu a Mira",
+          "text": "Você sofre –2 de penalidade de circunstância em ataques à distância até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Forma Desleixada",
+          "text": "Você sofre –2 de penalidade de circunstância nas jogadas de ataque até o fim do seu turno."
+        },
+        "magic": {
+          "title": "Fórmula Embaralhada",
+          "text": "Você sofre –2 de penalidade de circunstância em ataques com magia até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f09",
+      "effects": {
+        "melee": {
+          "title": "Perdeu a Pegada",
+          "text": "A sua arma voa 10 ft numa direção aleatória."
+        },
+        "ranged": {
+          "title": "Aljava Derrubada",
+          "text": "Você derruba a munição: perde 1d4 unidades, e a próxima recarga leva uma ação de Interagir a mais."
+        },
+        "unarmed": {
+          "title": "Passou do Ponto",
+          "text": "Você tropeça 5 ft numa direção aleatória. Esse movimento não provoca reações."
+        },
+        "magic": {
+          "title": "Foco no Chão",
+          "text": "Você deixa cair o foco, pergaminho, varinha ou outro item que usou na magia."
+        }
+      }
+    },
+    {
+      "id": "f10",
+      "effects": {
+        "melee": {
+          "title": "Distensão",
+          "text": "Você fica desajeitado 1 por 1 minuto."
+        },
+        "ranged": {
+          "title": "Braço Forçado",
+          "text": "Você fica enfraquecido 1 por 1 minuto."
+        },
+        "unarmed": {
+          "title": "Tornozelo Torcido",
+          "text": "Você sofre –10 ft de penalidade de circunstância em todas as Velocidades por 1 minuto."
+        },
+        "magic": {
+          "title": "Enxaqueca",
+          "text": "Você fica estupefato 1 por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "f11",
+      "effects": {
+        "melee": {
+          "title": "Corte em Si Mesmo",
+          "text": "Você se acerta: role os dados de dano da arma e sofra esse dano."
+        },
+        "ranged": {
+          "title": "Ricocheteou",
+          "text": "O tiro ricocheteia: você sofre dano igual aos dados de dano da arma."
+        },
+        "unarmed": {
+          "title": "Socou a Parede",
+          "text": "Você sofre dano igual ao dado de dano do seu ataque desarmado mais o seu modificador de Força."
+        },
+        "magic": {
+          "title": "Saiu pela Culatra",
+          "text": "A magia acerta você em vez do alvo, mas você sofre metade do dano e nenhum outro efeito."
+        }
+      }
+    },
+    {
+      "id": "f12",
+      "effects": {
+        "melee": {
+          "title": "Previsível",
+          "text": "O alvo recebe +2 de bônus de circunstância na CA contra os seus ataques até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Posição Revelada",
+          "text": "Se você estava escondido ou não detectado, passa a observado. Senão, fica desprevenido até o início do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Lido Como um Livro",
+          "text": "O alvo recebe +2 de bônus de circunstância na CA contra os seus ataques desarmados até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Mãos Brilhando",
+          "text": "Você emite luz plena num raio de 20 ft e não pode ficar oculto nem escondido até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f13",
+      "effects": {
+        "melee": {
+          "title": "Girou Errado",
+          "text": "Você vira para o lado errado: fica desprevenido contra todas as criaturas até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Ofuscado pelo Brilho",
+          "text": "Você fica ofuscado até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Poeira nos Olhos",
+          "text": "Você fica ofuscado até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Clarão na Cara",
+          "text": "Você fica cegado até o início do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f14",
+      "effects": {
+        "melee": {
+          "title": "Arma Danificada",
+          "text": "A sua arma sofre dano igual aos próprios dados de dano (a Dureza se aplica)."
+        },
+        "ranged": {
+          "title": "Haste Rachada",
+          "text": "A sua arma sofre 2d6 de dano (a Dureza se aplica)."
+        },
+        "unarmed": {
+          "title": "Nós dos Dedos Roxos",
+          "text": "Você sofre 1d6 de dano contundente."
+        },
+        "magic": {
+          "title": "Foco Sobrecarregado",
+          "text": "O seu foco ou varinha sofre 2d6 de dano (a Dureza se aplica). Se não usou nenhum, você sofre 1d6 de dano de força."
+        }
+      }
+    },
+    {
+      "id": "f15",
+      "effects": {
+        "melee": {
+          "title": "Golpe Exaustivo",
+          "text": "Você fica fatigado até descansar por 10 minutos."
+        },
+        "ranged": {
+          "title": "Cãibra no Braço",
+          "text": "Você fica desajeitado 1 até descansar por 10 minutos."
+        },
+        "unarmed": {
+          "title": "Sem Fôlego",
+          "text": "Você fica fatigado até descansar por 10 minutos."
+        },
+        "magic": {
+          "title": "Exaustão Arcana",
+          "text": "Você fica fatigado até descansar por 10 minutos."
+        }
+      }
+    },
+    {
+      "id": "f16",
+      "effects": {
+        "melee": {
+          "title": "Golpe Desgovernado",
+          "text": "Você Anda 5 ft em direção ao alvo ou na direção do golpe (escolha do Mestre). Esse movimento provoca reações normalmente."
+        },
+        "ranged": {
+          "title": "Puxou Demais",
+          "text": "Você não pode Golpear com esta arma de novo até o início do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Membros Embolados",
+          "text": "Você fica desajeitado 1 e desprevenido até o início do seu próximo turno."
+        },
+        "magic": {
+          "title": "Gesto Preso",
+          "text": "Você não pode Conjurar uma Magia de novo até o início do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f17",
+      "effects": {
+        "melee": {
+          "title": "Confiança Abalada",
+          "text": "Você fica assustado 1."
+        },
+        "ranged": {
+          "title": "Dúvida",
+          "text": "Você fica assustado 1."
+        },
+        "unarmed": {
+          "title": "Humilhado",
+          "text": "Você fica assustado 1, e o alvo pode tentar Desmoralizar você como ação gratuita."
+        },
+        "magic": {
+          "title": "Vislumbre do Além",
+          "text": "Você fica assustado 2."
+        }
+      }
+    },
+    {
+      "id": "f18",
+      "effects": {
+        "melee": {
+          "title": "Abertura para o Inimigo",
+          "text": "O alvo pode fazer um Golpe contra você como reação."
+        },
+        "ranged": {
+          "title": "Erro à Queima-Roupa",
+          "text": "Se houver um inimigo adjacente a você, ele pode fazer um Golpe contra você como reação."
+        },
+        "unarmed": {
+          "title": "Contragolpe",
+          "text": "O alvo pode fazer um Golpe contra você como reação."
+        },
+        "magic": {
+          "title": "Guarda Aberta",
+          "text": "Um inimigo que alcance você pode fazer um Golpe contra você como reação."
+        }
+      }
+    },
+    {
+      "id": "f19",
+      "effects": {
+        "melee": {
+          "title": "Correia Arrebentada",
+          "text": "A sua armadura escorrega: você fica desajeitado 1 até gastar uma ação de Interagir para ajeitá-la."
+        },
+        "ranged": {
+          "title": "Capa Enganchada",
+          "text": "Você fica imobilizado até gastar uma ação de Interagir para se soltar."
+        },
+        "unarmed": {
+          "title": "Faixas Soltas",
+          "text": "As faixas ou luvas se soltam: você sofre –1 de penalidade de circunstância em ataques desarmados até gastar uma ação de Interagir para ajeitá-las."
+        },
+        "magic": {
+          "title": "Componentes Espalhados",
+          "text": "Você deixa cair a bolsa de componentes ou outro item que segure, à escolha do Mestre."
+        }
+      }
+    },
+    {
+      "id": "f20",
+      "effects": {
+        "melee": {
+          "title": "Ombro Deslocado",
+          "text": "Você fica enfraquecido 1 até receber cura."
+        },
+        "ranged": {
+          "title": "Soltou Mal",
+          "text": "Você fica desajeitado 1 até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Dedo Quebrado",
+          "text": "Você sofre –2 de penalidade de circunstância em ataques desarmados até receber cura."
+        },
+        "magic": {
+          "title": "Mente Chamuscada",
+          "text": "Você fica estupefato 1 até receber cura ou descansar por 10 minutos."
+        }
+      }
+    },
+    {
+      "id": "f21",
+      "effects": {
+        "melee": {
+          "title": "Levado pelo Impulso",
+          "text": "Você passa 5 ft além do alvo, para um espaço livre, se possível. Esse movimento provoca reações normalmente."
+        },
+        "ranged": {
+          "title": "Recuou",
+          "text": "Você dá um Passo para trás ao atirar e fica prostrado se o espaço atrás for terreno difícil."
+        },
+        "unarmed": {
+          "title": "Investida Exagerada",
+          "text": "Você fica prostrado num espaço adjacente ao alvo."
+        },
+        "magic": {
+          "title": "Puxado pela Magia",
+          "text": "A magia puxa você 5 ft em direção ao alvo. Esse movimento provoca reações normalmente."
+        }
+      }
+    },
+    {
+      "id": "f22",
+      "effects": {
+        "melee": {
+          "title": "Fio Cego",
+          "text": "A sua arma causa 1 de dano a menos por dado até você gastar 10 minutos cuidando dela."
+        },
+        "ranged": {
+          "title": "Corda Empenada",
+          "text": "Você sofre –1 de penalidade de circunstância em ataques com esta arma até gastar 10 minutos consertando-a."
+        },
+        "unarmed": {
+          "title": "Mãos Doloridas",
+          "text": "Os seus ataques desarmados causam 1 de dano a menos por dado até você descansar por 10 minutos."
+        },
+        "magic": {
+          "title": "Trama Desgastada",
+          "text": "Você sofre –1 de penalidade de circunstância em ataques com magia até descansar por 10 minutos."
+        }
+      }
+    },
+    {
+      "id": "f23",
+      "effects": {
+        "melee": {
+          "title": "Zumbido",
+          "text": "A arma bate na armadura com estrondo: você fica ensurdecido até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Clarão da Pólvora",
+          "text": "Você fica ofuscado e ensurdecido até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Cabeçada Errada",
+          "text": "Você fica estupefato 1 e ofuscado até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Falha Trovejante",
+          "text": "Você e cada criatura adjacente a você ficam ensurdecidos até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f24",
+      "effects": {
+        "melee": {
+          "title": "Atordoado pelo Erro",
+          "text": "Você fica atordoado 1."
+        },
+        "ranged": {
+          "title": "Hesitação",
+          "text": "Você fica lento 1 até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Tonto",
+          "text": "Você fica atordoado 1."
+        },
+        "magic": {
+          "title": "Branco",
+          "text": "Você fica atordoado 1."
+        }
+      }
+    },
+    {
+      "id": "f25",
+      "effects": {
+        "melee": {
+          "title": "Acertou o Chão",
+          "text": "A arma acerta o chão. O quadrado à sua frente vira terreno difícil por causa dos detritos até ser limpo."
+        },
+        "ranged": {
+          "title": "Munição Estragada",
+          "text": "As próximas 1d4 unidades de munição se estragam."
+        },
+        "unarmed": {
+          "title": "Levantou Poeira",
+          "text": "Você e o alvo ficam ofuscados até o fim do seu turno."
+        },
+        "magic": {
+          "title": "Surto Selvagem",
+          "text": "Uma explosão de 5 ft centrada num quadrado aleatório a até 10 ft de você se enche de faíscas inofensivas; quem estiver nela, incluindo você, fica ofuscado até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f26",
+      "effects": {
+        "melee": {
+          "title": "Embolado no Equipamento",
+          "text": "Você fica desajeitado 1 até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Dedos Presos",
+          "text": "Você sofre 1d4 de dano cortante."
+        },
+        "unarmed": {
+          "title": "Tropeço",
+          "text": "Você fica desprevenido até o fim do seu turno."
+        },
+        "magic": {
+          "title": "Engasgo",
+          "text": "Você sofre 1d4 de dano do tipo da magia."
+        }
+      }
+    },
+    {
+      "id": "f27",
+      "effects": {
+        "melee": {
+          "title": "Se Cortou",
+          "text": "Você sofre 1d4 de dano persistente de sangramento."
+        },
+        "ranged": {
+          "title": "Chicotada da Corda",
+          "text": "Você sofre 1d4 de dano persistente de sangramento."
+        },
+        "unarmed": {
+          "title": "Nó Aberto",
+          "text": "Você sofre 1d4 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Resíduo Ardente",
+          "text": "Você sofre 1d4 de dano persistente do tipo da magia (fogo, se ela não tiver tipo)."
+        }
+      }
+    },
+    {
+      "id": "f28",
+      "effects": {
+        "melee": {
+          "title": "Golpe Largo",
+          "text": "Você fica desprevenido e sofre –2 de penalidade de circunstância em Reflexos até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Mira Trêmula",
+          "text": "Você fica desajeitado 1 até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Pés Trocados",
+          "text": "Você fica desprevenido até o início do seu próximo turno e sofre –5 ft de penalidade de circunstância em todas as Velocidades até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Estática Mental",
+          "text": "Você sofre –2 de penalidade de estado em Vontade até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f29",
+      "effects": {
+        "melee": {
+          "title": "Desarmado",
+          "text": "O alvo pode tentar Desarmar você como ação gratuita, usando o modificador de Atletismo dele."
+        },
+        "ranged": {
+          "title": "Flecha Aparada",
+          "text": "O alvo ou um inimigo adjacente pode aparar ou desviar a munição. Você não pode reaproveitá-la."
+        },
+        "unarmed": {
+          "title": "Jogado no Chão",
+          "text": "O alvo pode tentar Derrubar você como ação gratuita."
+        },
+        "magic": {
+          "title": "Magia Devolvida",
+          "text": "O alvo pode fazer um Golpe contra você como reação; se acertar, causa também 1d6 de dano do tipo da sua magia."
+        }
+      }
+    },
+    {
+      "id": "f30",
+      "effects": {
+        "melee": {
+          "title": "Arma Partida",
+          "text": "A sua arma fica quebrada, a menos que seja mágica ou de material precioso; nesse caso, sofre 2d6 de dano (a Dureza se aplica)."
+        },
+        "ranged": {
+          "title": "Braço do Arco Rachou",
+          "text": "A sua arma fica quebrada, a menos que seja mágica ou de material precioso; nesse caso, sofre 2d6 de dano (a Dureza se aplica)."
+        },
+        "unarmed": {
+          "title": "Mão Quebrada",
+          "text": "Você sofre –2 de penalidade de circunstância em ataques desarmados e fica enfraquecido 1 até receber cura."
+        },
+        "magic": {
+          "title": "Foco Queimado",
+          "text": "O seu foco, varinha ou cajado sofre 3d6 de dano (a Dureza se aplica). Se não usou nenhum, você fica estupefato 2 até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f31",
+      "effects": {
+        "melee": {
+          "title": "Escudo Enroscado",
+          "text": "Se estiver com escudo, não pode Erguer Escudo até o início do seu próximo turno. Senão, fica desprevenido até lá."
+        },
+        "ranged": {
+          "title": "Linha de Tiro Suja",
+          "text": "Você sofre –2 de penalidade de circunstância em ataques à distância contra outros alvos até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Travado",
+          "text": "O alvo agarra você como ação gratuita, a menos que você seja bem-sucedido num salvamento de Reflexos contra a CD de Atletismo dele."
+        },
+        "magic": {
+          "title": "Lábios Selados",
+          "text": "Você não pode Conjurar Magias que exijam fala até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f32",
+      "effects": {
+        "melee": {
+          "title": "Recuperação Desajeitada",
+          "text": "Você fica desajeitado 1 até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Perdeu de Vista",
+          "text": "Você perde o alvo de vista: ele fica oculto para você até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Tornozelo Virado",
+          "text": "Você sofre –10 ft de penalidade de circunstância em todas as Velocidades até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Vista Embaçada",
+          "text": "Você fica ofuscado por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "f33",
+      "effects": {
+        "melee": {
+          "title": "Cabo na Cara",
+          "text": "Você sofre 1d6 de dano contundente e fica ofuscado até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Coice da Arma",
+          "text": "Você sofre 1d6 de dano contundente e fica prostrado."
+        },
+        "unarmed": {
+          "title": "Aterrissagem Ruim",
+          "text": "Você sofre 1d6 de dano contundente e fica prostrado."
+        },
+        "magic": {
+          "title": "Retorno Arcano",
+          "text": "Você sofre 1d6 de dano de força por ranque da magia (máximo 5d6)."
+        }
+      }
+    },
+    {
+      "id": "f34",
+      "effects": {
+        "melee": {
+          "title": "Distraído",
+          "text": "Você sofre –2 de penalidade de estado em Percepção até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Olhou para o Lado",
+          "text": "Você fica desprevenido contra o alvo até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Perdido na Briga",
+          "text": "Você fica desprevenido contra criaturas que não sejam o alvo até o início do seu próximo turno."
+        },
+        "magic": {
+          "title": "Palavras Que Ecoam",
+          "text": "Você fica fascinado pelo eco da sua própria magia até o fim do seu turno."
+        }
+      }
+    },
+    {
+      "id": "f35",
+      "effects": {
+        "melee": {
+          "title": "Lado Errado",
+          "text": "Você bate com o cabo ou a parte chata: sofre dano contundente igual a um dado de dano da arma."
+        },
+        "ranged": {
+          "title": "Flecha no Chapéu",
+          "text": "O tiro sobe e cai perto de você: você sofre 1d6 de dano perfurante."
+        },
+        "unarmed": {
+          "title": "Mordeu a Língua",
+          "text": "Você sofre 1d4 de dano e não consegue falar até o fim do seu próximo turno."
+        },
+        "magic": {
+          "title": "Pronúncia Errada",
+          "text": "A magia cria um efeito inofensivo e constrangedor, e você fica assustado 1."
+        }
+      }
+    },
+    {
+      "id": "f36",
+      "effects": {
+        "melee": {
+          "title": "Esgotado",
+          "text": "Você fica lento 1 por 1 rodada."
+        },
+        "ranged": {
+          "title": "Recarga Atrapalhada",
+          "text": "A próxima recarga, neste turno ou no próximo, leva 1 ação a mais."
+        },
+        "unarmed": {
+          "title": "Ofegante",
+          "text": "Você fica lento 1 por 1 rodada."
+        },
+        "magic": {
+          "title": "Mana Drenada",
+          "text": "Você fica lento 1 por 1 rodada."
+        }
+      }
+    },
+    {
+      "id": "f37",
+      "effects": {
+        "melee": {
+          "title": "Arma Lançada",
+          "text": "A sua arma voa 2d4 × 5 ft para longe, na direção que o Mestre escolher."
+        },
+        "ranged": {
+          "title": "Munição Espalhada",
+          "text": "Você derruba toda a munição solta no seu espaço. Juntá-la leva uma ação de Interagir."
+        },
+        "unarmed": {
+          "title": "Escapou da Mão",
+          "text": "Você deixa cair um item que segure, à escolha do Mestre."
+        },
+        "magic": {
+          "title": "Pergaminho Borrado",
+          "text": "Se conjurou de um pergaminho, ele se gasta sem efeito. Senão, você deixa cair um item que segure, à escolha do Mestre."
+        }
+      }
+    },
+    {
+      "id": "f38",
+      "effects": {
+        "melee": {
+          "title": "Aliado no Caminho",
+          "text": "Um aliado adjacente, se houver, fica desprevenido até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Aliado Assustado",
+          "text": "Um aliado a até 10 ft do alvo, se houver, fica assustado 1."
+        },
+        "unarmed": {
+          "title": "Embolado com um Aliado",
+          "text": "Você e um aliado adjacente, se houver, ficam prostrados."
+        },
+        "magic": {
+          "title": "Respingo da Magia",
+          "text": "Cada aliado adjacente a você, se houver, sofre 1d6 de dano do tipo da magia."
+        }
+      }
+    },
+    {
+      "id": "f39",
+      "effects": {
+        "melee": {
+          "title": "Pé Virado",
+          "text": "Você fica prostrado e sofre –5 ft de penalidade de circunstância em todas as Velocidades por 1 minuto."
+        },
+        "ranged": {
+          "title": "Tropeçou no Entulho",
+          "text": "Você fica prostrado."
+        },
+        "unarmed": {
+          "title": "Virilha Distendida",
+          "text": "Você sofre –10 ft de penalidade de circunstância em todas as Velocidades até receber cura."
+        },
+        "magic": {
+          "title": "Soluço de Levitação",
+          "text": "Você flutua 5 ft para cima e desce no fim do seu turno, ficando prostrado."
+        }
+      }
+    },
+    {
+      "id": "f40",
+      "effects": {
+        "melee": {
+          "title": "Abalado",
+          "text": "Você fica assustado 1 e não pode reduzir para menos de 1 até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Perdeu a Coragem",
+          "text": "Você fica assustado 1."
+        },
+        "unarmed": {
+          "title": "Choque de Dor",
+          "text": "Você fica enjoado 1."
+        },
+        "magic": {
+          "title": "Sussurros",
+          "text": "Você fica assustado 1 e estupefato 1 até o fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "f41",
+      "effects": {
+        "melee": {
+          "title": "Se Arranhou",
+          "text": "Você sofre dano igual a um dado de dano da arma."
+        },
+        "ranged": {
+          "title": "Lascas",
+          "text": "Você sofre 1d4 de dano perfurante."
+        },
+        "unarmed": {
+          "title": "Esfolado",
+          "text": "Você sofre 1d4 de dano cortante."
+        },
+        "magic": {
+          "title": "Choque Estático",
+          "text": "Você sofre 1d4 de dano de eletricidade."
+        }
+      }
+    },
+    {
+      "id": "f42",
+      "effects": {
+        "melee": {
+          "title": "Bolsa Aberta",
+          "text": "A bolsa do cinto se abre: um consumível aleatório cai no seu espaço."
+        },
+        "ranged": {
+          "title": "Aljava Virada",
+          "text": "A aljava ou bolsa de munição vira: 1d6 unidades caem no seu espaço."
+        },
+        "unarmed": {
+          "title": "Mochila Solta",
+          "text": "A alça da mochila arrebenta: ela cai no seu espaço."
+        },
+        "magic": {
+          "title": "Reagentes Derramados",
+          "text": "Um consumível aleatório que você carrega se estraga."
+        }
+      }
+    },
+    {
+      "id": "f43",
+      "effects": {
+        "melee": {
+          "title": "Fora de Alcance",
+          "text": "Até o fim do seu próximo turno, você não pode fazer Golpes corpo a corpo contra o alvo sem antes dar um Passo."
+        },
+        "ranged": {
+          "title": "Tiro Aberto",
+          "text": "O seu próximo Golpe à distância neste turno sofre –2 de penalidade de circunstância."
+        },
+        "unarmed": {
+          "title": "Alcançou Demais",
+          "text": "Você fica desprevenido até o fim do seu turno."
+        },
+        "magic": {
+          "title": "Dissipada",
+          "text": "O seu próximo ataque com magia neste turno sofre –2 de penalidade de circunstância."
+        }
+      }
+    },
+    {
+      "id": "f44",
+      "effects": {
+        "melee": {
+          "title": "Braços Pesados",
+          "text": "Você fica enfraquecido 1 até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Mãos Tremendo",
+          "text": "Você fica desajeitado 1 até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Drenado",
+          "text": "Você fica drenado 1."
+        },
+        "magic": {
+          "title": "Sifão Invertido",
+          "text": "Você fica drenado 1."
+        }
+      }
+    },
+    {
+      "id": "f45",
+      "effects": {
+        "melee": {
+          "title": "Chutou a Própria Canela",
+          "text": "Você sofre 1d6 de dano contundente e fica desprevenido até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Fumaça nos Olhos",
+          "text": "Você fica ofuscado até o fim do seu próximo turno."
+        },
+        "unarmed": {
+          "title": "Pé Errado",
+          "text": "Você fica prostrado."
+        },
+        "magic": {
+          "title": "Vestes Fumegando",
+          "text": "Você sofre 1d6 de dano persistente de fogo."
+        }
+      }
+    },
+    {
+      "id": "f46",
+      "effects": {
+        "melee": {
+          "title": "Perdeu o Ritmo",
+          "text": "Você não pode usar ações com o traço pressão até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Tiro Desperdiçado",
+          "text": "Este ataque conta como dois para a sua penalidade por ataques múltiplos."
+        },
+        "unarmed": {
+          "title": "Sem Gás",
+          "text": "Este ataque conta como dois para a sua penalidade por ataques múltiplos."
+        },
+        "magic": {
+          "title": "Gastou Demais",
+          "text": "Este ataque conta como dois para a sua penalidade por ataques múltiplos."
+        }
+      }
+    },
+    {
+      "id": "f47",
+      "effects": {
+        "melee": {
+          "title": "Debatendo-se",
+          "text": "Cada criatura adjacente a você, aliada ou inimiga, sofre 1d4 de dano do tipo da sua arma."
+        },
+        "ranged": {
+          "title": "Tiro Perdido",
+          "text": "O tiro acerta uma criatura aleatória a até 30 ft do alvo, que não seja o alvo, causando dano normal."
+        },
+        "unarmed": {
+          "title": "Errou e Girou",
+          "text": "Você gira no lugar: até o início do seu próximo turno, você e cada criatura adjacente ficam desprevenidos uns contra os outros."
+        },
+        "magic": {
+          "title": "Magia Selvagem",
+          "text": "A magia acerta uma criatura aleatória a até 30 ft do alvo (pode ser você), causando dano normal."
+        }
+      }
+    },
+    {
+      "id": "f48",
+      "effects": {
+        "melee": {
+          "title": "Flanco Exposto",
+          "text": "Inimigos que flanqueiam você recebem +1 de bônus de circunstância nos ataques contra você até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Silhueta à Vista",
+          "text": "Até o início do seu próximo turno, ataques à distância contra você recebem +1 de bônus de circunstância."
+        },
+        "unarmed": {
+          "title": "Fora da Linha",
+          "text": "Você fica desprevenido até o início do seu próximo turno."
+        },
+        "magic": {
+          "title": "Marca do Fracasso",
+          "text": "Até o início do seu próximo turno, inimigos recebem +1 de bônus de circunstância nos ataques contra você."
+        }
+      }
+    },
+    {
+      "id": "f49",
+      "effects": {
+        "melee": {
+          "title": "Erro Catastrófico",
+          "text": "Você fica prostrado, deixa cair a arma e fica desprevenido até o início do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Arma Explode",
+          "text": "A sua arma sofre 3d6 de dano (a Dureza se aplica), e você sofre 1d6 de dano."
+        },
+        "unarmed": {
+          "title": "Desabou",
+          "text": "Você fica prostrado e atordoado 1."
+        },
+        "magic": {
+          "title": "Sobrecarga Mágica",
+          "text": "Você sofre 2d6 de dano de força e fica atordoado 1."
+        }
+      }
+    },
+    {
+      "id": "f50",
+      "effects": {
+        "melee": {
+          "title": "Finta Desajeitada",
+          "text": "O alvo recebe +1 de bônus de circunstância na CA contra você até o fim do seu próximo turno."
+        },
+        "ranged": {
+          "title": "Padrão Previsível",
+          "text": "O alvo recebe +1 de bônus de circunstância na CA contra os seus ataques à distância até o fim do encontro."
+        },
+        "unarmed": {
+          "title": "Aprendeu o Seu Estilo",
+          "text": "O alvo recebe +1 de bônus de circunstância na CA contra os seus ataques desarmados até o fim do encontro."
+        },
+        "magic": {
+          "title": "Proteção Despertada",
+          "text": "O alvo recebe +1 de bônus de estado nos salvamentos contra as suas magias até o fim do encontro."
+        }
+      }
+    },
+    {
+      "id": "f51",
+      "effects": {
+        "melee": {
+          "title": "Por Pouco",
+          "text": "Nenhum efeito extra, mas você fica desprevenido até o fim do seu turno."
+        },
+        "ranged": {
+          "title": "Quase",
+          "text": "Nenhum efeito extra, mas você não pode Golpear com esta arma de novo neste turno."
+        },
+        "unarmed": {
+          "title": "Sacode a Poeira",
+          "text": "Nenhum efeito extra, mas você não pode usar reações até o início do seu próximo turno."
+        },
+        "magic": {
+          "title": "Apagou à Toa",
+          "text": "Nenhum efeito extra, mas você fica estupefato 1 até o fim do seu turno."
+        }
+      }
+    },
+    {
+      "id": "f52",
+      "effects": {
+        "melee": {
+          "title": "Trapalhada Lendária",
+          "text": "Você se acerta com a arma: sofre dano normal, fica prostrado e deixa cair a arma."
+        },
+        "ranged": {
+          "title": "Disparo Lendário",
+          "text": "O tiro acerta você: sofre dano normal, e a arma emperra até você gastar uma ação de Interagir para destravá-la."
+        },
+        "unarmed": {
+          "title": "Tombo Lendário",
+          "text": "Você fica prostrado, atordoado 1 e sofre 1d6 de dano contundente."
+        },
+        "magic": {
+          "title": "Retorno Lendário",
+          "text": "A magia afeta você como se fosse o alvo, com salvamento básico se ela tiver salvamento."
+        }
+      }
+    }
+  ]
+}

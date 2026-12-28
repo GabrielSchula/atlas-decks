@@ -1,0 +1,1119 @@
+{
+  "schemaVersion": 1,
+  "id": "critical-hits-en",
+  "name": "Critical Hits",
+  "subtitle": "Open critical hit deck for PF2e (CC0)",
+  "theme": "gold",
+  "categories": [
+    {
+      "id": "bludgeoning",
+      "name": "Bludgeoning"
+    },
+    {
+      "id": "piercing",
+      "name": "Piercing"
+    },
+    {
+      "id": "slashing",
+      "name": "Slashing"
+    },
+    {
+      "id": "magic",
+      "name": "Bomb or Spell"
+    }
+  ],
+  "cards": [
+    {
+      "id": "h01",
+      "effects": {
+        "bludgeoning": {
+          "title": "Ringing Blow",
+          "text": "The target is stunned 1."
+        },
+        "piercing": {
+          "title": "Pinned Nerve",
+          "text": "The target is clumsy 1 until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Shallow Gash",
+          "text": "The target takes 1d6 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Arcane Static",
+          "text": "The target is stupefied 1 until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h02",
+      "effects": {
+        "bludgeoning": {
+          "title": "Knocked Flat",
+          "text": "The target is knocked prone."
+        },
+        "piercing": {
+          "title": "Through the Gap",
+          "text": "The target is off-guard until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Hamstrung",
+          "text": "The target takes a –10-foot status penalty to its Speeds for 1 minute."
+        },
+        "magic": {
+          "title": "Blinding Flash",
+          "text": "The target is dazzled until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h03",
+      "effects": {
+        "bludgeoning": {
+          "title": "Rib Cracker",
+          "text": "The target is enfeebled 1 for 1 minute."
+        },
+        "piercing": {
+          "title": "Lodged Point",
+          "text": "The target takes 1d6 persistent bleed damage. It can't end it while the weapon or ammunition stays lodged; removing it takes an Interact action."
+        },
+        "slashing": {
+          "title": "Open Wound",
+          "text": "The target takes 1 persistent bleed damage per weapon damage die."
+        },
+        "magic": {
+          "title": "Lingering Energy",
+          "text": "The target takes 1d6 persistent damage of the attack's damage type."
+        }
+      }
+    },
+    {
+      "id": "h04",
+      "effects": {
+        "bludgeoning": {
+          "title": "Thrown Back",
+          "text": "The target is pushed 10 feet directly away from you."
+        },
+        "piercing": {
+          "title": "Pinned in Place",
+          "text": "The target is immobilized until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Sword Arm",
+          "text": "The target drops one held item of your choice in its space."
+        },
+        "magic": {
+          "title": "Ears Ringing",
+          "text": "The target is deafened for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "h05",
+      "effects": {
+        "bludgeoning": {
+          "title": "Wind Knocked Out",
+          "text": "The target is slowed 1 until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Punctured Lung",
+          "text": "The target is sickened 1 and can't speak above a whisper until it is no longer sickened."
+        },
+        "slashing": {
+          "title": "Crimson Spray",
+          "text": "The target takes 1d8 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Mind Shock",
+          "text": "The target is stupefied 2 until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h06",
+      "effects": {
+        "bludgeoning": {
+          "title": "Dented Armor",
+          "text": "The target takes a –1 circumstance penalty to AC until it spends 1 minute fixing its armor."
+        },
+        "piercing": {
+          "title": "Joint Shot",
+          "text": "The target is clumsy 2 until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Strap Cut",
+          "text": "The target's armor slips: it is off-guard until it spends an Interact action to fix it."
+        },
+        "magic": {
+          "title": "Seared Flesh",
+          "text": "The target can't regain Hit Points until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h07",
+      "effects": {
+        "bludgeoning": {
+          "title": "Skull Rattler",
+          "text": "The target must succeed at a Fortitude save (your class or spell DC) or be stunned 2 (stunned 1 on a success)."
+        },
+        "piercing": {
+          "title": "Eye Shot",
+          "text": "The target must succeed at a Reflex save (your class or spell DC) or be blinded until the end of its next turn (dazzled on a success)."
+        },
+        "slashing": {
+          "title": "Brow Cut",
+          "text": "Blood runs into the target's eyes: it is dazzled until it spends an Interact action to wipe them."
+        },
+        "magic": {
+          "title": "Overwhelmed Senses",
+          "text": "The target is dazzled and deafened until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h08",
+      "effects": {
+        "bludgeoning": {
+          "title": "Bell Rung",
+          "text": "The target is off-guard and can't use reactions until the start of its next turn."
+        },
+        "piercing": {
+          "title": "Deep Puncture",
+          "text": "The attack deals 1 extra weapon damage die."
+        },
+        "slashing": {
+          "title": "Clean Slice",
+          "text": "The attack deals 1 extra weapon damage die."
+        },
+        "magic": {
+          "title": "Surging Power",
+          "text": "The attack deals 1 extra damage die of the same type."
+        }
+      }
+    },
+    {
+      "id": "h09",
+      "effects": {
+        "bludgeoning": {
+          "title": "Broken Fingers",
+          "text": "The target is enfeebled 1 and takes a –2 circumstance penalty to attack rolls with its hands for 1 minute."
+        },
+        "piercing": {
+          "title": "Through the Hand",
+          "text": "The target drops one held item of your choice and is enfeebled 1 until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Severed Tendon",
+          "text": "The target is clumsy 1 for 1 minute."
+        },
+        "magic": {
+          "title": "Numbing Charge",
+          "text": "The target is clumsy 1 and enfeebled 1 until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h10",
+      "effects": {
+        "bludgeoning": {
+          "title": "Spun Around",
+          "text": "The target is off-guard until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Nicked Artery",
+          "text": "The target takes 2d6 persistent bleed damage."
+        },
+        "slashing": {
+          "title": "Off Balance",
+          "text": "The target is off-guard until the end of its next turn."
+        },
+        "magic": {
+          "title": "Disrupted Focus",
+          "text": "Until the end of its next turn, the target must succeed at a DC 5 flat check to Cast a Spell or the spell is lost."
+        }
+      }
+    },
+    {
+      "id": "h11",
+      "effects": {
+        "bludgeoning": {
+          "title": "Shattered Shield",
+          "text": "If the target is holding a shield, the shield takes your attack's damage (Hardness applies). Otherwise, it's off-guard until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Pinned to the Ground",
+          "text": "If the target is prone, it is immobilized until it Escapes (your class or spell DC). Otherwise, it is knocked prone."
+        },
+        "slashing": {
+          "title": "Cleaving Follow-Through",
+          "text": "Make a Strike with the same weapon against another enemy adjacent to the target, if any. This doesn't count toward your multiple attack penalty."
+        },
+        "magic": {
+          "title": "Arc of Power",
+          "text": "Another creature of your choice within 10 feet of the target takes damage equal to half the attack's damage."
+        }
+      }
+    },
+    {
+      "id": "h12",
+      "effects": {
+        "bludgeoning": {
+          "title": "Teeth Loosened",
+          "text": "The target is sickened 1 and can't speak clearly until the end of its next turn, so it can't use auditory or linguistic actions."
+        },
+        "piercing": {
+          "title": "Pierced Throat",
+          "text": "Until the end of its next turn, the target must succeed at a DC 5 flat check to use a linguistic action or to Cast a Spell with verbal components."
+        },
+        "slashing": {
+          "title": "Throat Nick",
+          "text": "The target takes 1d6 persistent bleed damage and can only whisper while it bleeds."
+        },
+        "magic": {
+          "title": "Silenced",
+          "text": "The target can't speak until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h13",
+      "effects": {
+        "bludgeoning": {
+          "title": "Concussion",
+          "text": "The target is stupefied 1 for 1 minute."
+        },
+        "piercing": {
+          "title": "Gut Shot",
+          "text": "The target is sickened 2."
+        },
+        "slashing": {
+          "title": "Gutted",
+          "text": "The target takes 1d6 persistent bleed damage and is sickened 1."
+        },
+        "magic": {
+          "title": "Nauseating Burst",
+          "text": "The target is sickened 1 and slowed 1 until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h14",
+      "effects": {
+        "bludgeoning": {
+          "title": "Sent Sprawling",
+          "text": "The target is pushed 5 feet away from you and knocked prone."
+        },
+        "piercing": {
+          "title": "Kneecapped",
+          "text": "The target is knocked prone and takes a –5-foot circumstance penalty to its Speeds for 1 minute."
+        },
+        "slashing": {
+          "title": "Leg Wound",
+          "text": "The target takes a –10-foot circumstance penalty to its Speeds until it receives healing."
+        },
+        "magic": {
+          "title": "Knocked Down",
+          "text": "The target is knocked prone."
+        }
+      }
+    },
+    {
+      "id": "h15",
+      "effects": {
+        "bludgeoning": {
+          "title": "Crushing Impact",
+          "text": "Triple the weapon's damage dice instead of doubling them."
+        },
+        "piercing": {
+          "title": "Vital Point",
+          "text": "Triple the weapon's damage dice instead of doubling them."
+        },
+        "slashing": {
+          "title": "Mortal Cut",
+          "text": "Triple the weapon's damage dice instead of doubling them."
+        },
+        "magic": {
+          "title": "Overcharged",
+          "text": "Triple the spell's or bomb's damage dice instead of doubling them."
+        }
+      }
+    },
+    {
+      "id": "h16",
+      "effects": {
+        "bludgeoning": {
+          "title": "Reeling",
+          "text": "The target is slowed 1 until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Shoulder Shot",
+          "text": "The target takes a –2 circumstance penalty to attack rolls until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Arm Slash",
+          "text": "The target is enfeebled 1 until the end of its next turn."
+        },
+        "magic": {
+          "title": "Shaken Resolve",
+          "text": "The target is frightened 1."
+        }
+      }
+    },
+    {
+      "id": "h17",
+      "effects": {
+        "bludgeoning": {
+          "title": "Bone Bruise",
+          "text": "The target is drained 1."
+        },
+        "piercing": {
+          "title": "Bleeding Out",
+          "text": "The target takes 1d6 persistent bleed damage. The DC to end it is 20 instead of 15."
+        },
+        "slashing": {
+          "title": "Lost Blood",
+          "text": "The target is drained 1."
+        },
+        "magic": {
+          "title": "Life Leech",
+          "text": "The target is drained 1, and you gain temporary Hit Points equal to your level for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "h18",
+      "effects": {
+        "bludgeoning": {
+          "title": "Guard Smashed",
+          "text": "The target is off-guard to your next attack before the end of your next turn."
+        },
+        "piercing": {
+          "title": "Exposed Weakness",
+          "text": "Your allies' next attack against the target before the end of your next turn gains a +2 circumstance bonus."
+        },
+        "slashing": {
+          "title": "Opening Made",
+          "text": "The target is off-guard to your allies until the start of your next turn."
+        },
+        "magic": {
+          "title": "Marked by Magic",
+          "text": "The target glows: it can't be concealed or invisible and gains no benefit from those until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h19",
+      "effects": {
+        "bludgeoning": {
+          "title": "Staggered",
+          "text": "The target loses 1 action on its next turn (it is stunned 1)."
+        },
+        "piercing": {
+          "title": "Pain Lance",
+          "text": "The target is frightened 1 and can't reduce its frightened value below 1 until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Fearsome Wound",
+          "text": "The target is frightened 2."
+        },
+        "magic": {
+          "title": "Terrifying Display",
+          "text": "The target and each enemy within 10 feet of it that saw the attack are frightened 1."
+        }
+      }
+    },
+    {
+      "id": "h20",
+      "effects": {
+        "bludgeoning": {
+          "title": "Ground Into the Dirt",
+          "text": "The target is knocked prone and can't Stand until the end of its next turn unless it succeeds at an Athletics check (your class or spell DC)."
+        },
+        "piercing": {
+          "title": "Nailed to the Wall",
+          "text": "If the target is adjacent to a wall or large object, it is immobilized until it Escapes (your class or spell DC). Otherwise, it is off-guard until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Back Cut",
+          "text": "The target is off-guard and takes 1d4 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Gravity Surge",
+          "text": "The target is knocked prone and pushed 5 feet away from you."
+        }
+      }
+    },
+    {
+      "id": "h21",
+      "effects": {
+        "bludgeoning": {
+          "title": "Dazed",
+          "text": "The target is stupefied 1 and off-guard until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Quivering Shaft",
+          "text": "The target takes 1d4 persistent bleed damage and is clumsy 1 while the bleeding lasts."
+        },
+        "slashing": {
+          "title": "Finger Off",
+          "text": "The target is clumsy 1 until it receives healing and takes a –1 circumstance penalty to Thievery checks."
+        },
+        "magic": {
+          "title": "Jinxed",
+          "text": "The target takes a –1 status penalty to saving throws for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "h22",
+      "effects": {
+        "bludgeoning": {
+          "title": "Battered",
+          "text": "The target is fatigued until it rests for 10 minutes."
+        },
+        "piercing": {
+          "title": "Lingering Ache",
+          "text": "The target is enfeebled 1 until it receives healing."
+        },
+        "slashing": {
+          "title": "Exhausting Wound",
+          "text": "The target is fatigued until it receives healing."
+        },
+        "magic": {
+          "title": "Draining Touch",
+          "text": "The target is enfeebled 1 and drained 1."
+        }
+      }
+    },
+    {
+      "id": "h23",
+      "effects": {
+        "bludgeoning": {
+          "title": "Weapon Knocked Away",
+          "text": "The target drops one held weapon, which lands 10 feet away in a direction you choose."
+        },
+        "piercing": {
+          "title": "Wrist Shot",
+          "text": "The target drops one held item of your choice."
+        },
+        "slashing": {
+          "title": "Disarming Cut",
+          "text": "The target drops one held weapon, and takes 1d4 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Hot Metal",
+          "text": "The target drops one held metal item unless it takes 1d6 fire damage to keep holding it."
+        }
+      }
+    },
+    {
+      "id": "h24",
+      "effects": {
+        "bludgeoning": {
+          "title": "Heavy Hand",
+          "text": "The target is slowed 1 for 1 round and enfeebled 1 until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Skewered",
+          "text": "The target is immobilized and off-guard until the end of its next turn, as long as you keep holding the weapon. If you let go, the effect ends."
+        },
+        "slashing": {
+          "title": "Ragged Wound",
+          "text": "The target takes 1d6 persistent bleed damage and is off-guard until the end of its next turn."
+        },
+        "magic": {
+          "title": "Clinging Flames",
+          "text": "The target takes 2d6 persistent fire damage, or persistent damage of the attack's type if it isn't fire."
+        }
+      }
+    },
+    {
+      "id": "h25",
+      "effects": {
+        "bludgeoning": {
+          "title": "Crushed Throat",
+          "text": "The target is sickened 1 and must succeed at a Fortitude save (your class or spell DC) or be unable to breathe or speak until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Heart Strike",
+          "text": "If this attack doesn't reduce the target to 0 Hit Points, it takes 2d6 persistent bleed damage. A creature without a heart takes 1d6 extra damage instead."
+        },
+        "slashing": {
+          "title": "Deep Laceration",
+          "text": "The target takes 2d6 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Soul Scorch",
+          "text": "The target is drained 1 and stupefied 1 for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "h26",
+      "effects": {
+        "bludgeoning": {
+          "title": "Thunderclap",
+          "text": "The target and each creature adjacent to it are deafened until the end of the target's next turn."
+        },
+        "piercing": {
+          "title": "Ricochet",
+          "text": "Another creature of your choice within 15 feet of the target takes damage equal to the weapon's damage dice (not doubled)."
+        },
+        "slashing": {
+          "title": "Whirling Edge",
+          "text": "Each enemy adjacent to you other than the target takes damage equal to your Strength modifier."
+        },
+        "magic": {
+          "title": "Chain Reaction",
+          "text": "One other creature within 10 feet of the target takes damage equal to the spell's or bomb's damage dice (not doubled) of the same type."
+        }
+      }
+    },
+    {
+      "id": "h27",
+      "effects": {
+        "bludgeoning": {
+          "title": "Jaw Breaker",
+          "text": "The target is stunned 1 and can't speak until it receives healing."
+        },
+        "piercing": {
+          "title": "Cheek Pierced",
+          "text": "The target is sickened 1 and takes a –2 circumstance penalty to Deception, Diplomacy and Performance checks until it receives healing."
+        },
+        "slashing": {
+          "title": "Ear Clipped",
+          "text": "The target takes 1d4 persistent bleed damage and a –2 status penalty to Perception checks based on hearing until it receives healing."
+        },
+        "magic": {
+          "title": "Withering Bolt",
+          "text": "The target is enfeebled 2 until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h28",
+      "effects": {
+        "bludgeoning": {
+          "title": "Off Its Feet",
+          "text": "The target is pushed 5 feet and knocked prone. If it hits a wall or creature, it takes 1d6 bludgeoning damage."
+        },
+        "piercing": {
+          "title": "Foot Pinned",
+          "text": "The target is immobilized until it uses an Interact action to free itself."
+        },
+        "slashing": {
+          "title": "Ankle Slash",
+          "text": "The target takes a –10-foot circumstance penalty to its Speeds until the end of its next turn and 1d4 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Frozen Limbs",
+          "text": "The target is slowed 1 until the end of its next turn and takes a –10-foot status penalty to its Speeds for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "h29",
+      "effects": {
+        "bludgeoning": {
+          "title": "Rattled",
+          "text": "The target takes a –2 status penalty to Will saves until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Distracting Pain",
+          "text": "The target takes a –2 status penalty to Perception and Will saves until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Stinging Cut",
+          "text": "The target takes a –2 circumstance penalty to its next attack roll before the end of its next turn."
+        },
+        "magic": {
+          "title": "Mind Fog",
+          "text": "The target is confused until the end of its next turn unless it succeeds at a Will save (your class or spell DC)."
+        }
+      }
+    },
+    {
+      "id": "h30",
+      "effects": {
+        "bludgeoning": {
+          "title": "Hammered Flat",
+          "text": "The target is knocked prone and stunned 1."
+        },
+        "piercing": {
+          "title": "Two Holes",
+          "text": "The attack deals 1d6 extra precision damage, and the target takes 1d4 persistent bleed damage."
+        },
+        "slashing": {
+          "title": "Flesh Wound",
+          "text": "The target takes 1d4 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Static Cling",
+          "text": "The target takes 1d6 persistent electricity damage and is clumsy 1 while it lasts."
+        }
+      }
+    },
+    {
+      "id": "h31",
+      "effects": {
+        "bludgeoning": {
+          "title": "Bruised Ego",
+          "text": "The target is frightened 1 and takes a –1 circumstance penalty to attack rolls against you until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Taunting Wound",
+          "text": "On its next turn, the target takes a –2 circumstance penalty to attack rolls against creatures other than you."
+        },
+        "slashing": {
+          "title": "Humiliating Slash",
+          "text": "The target is frightened 1, and you can attempt to Demoralize it as a free action."
+        },
+        "magic": {
+          "title": "Sapping Hex",
+          "text": "The target is clumsy 1, enfeebled 1 and stupefied 1 until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h32",
+      "effects": {
+        "bludgeoning": {
+          "title": "Knee Smash",
+          "text": "The target is knocked prone and takes a –10-foot circumstance penalty to its Speeds until it receives healing."
+        },
+        "piercing": {
+          "title": "Pinned Foot",
+          "text": "The target takes a –15-foot circumstance penalty to its Speeds until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Crippling Cut",
+          "text": "The target is clumsy 1 and takes a –10-foot circumstance penalty to its Speeds for 1 minute."
+        },
+        "magic": {
+          "title": "Rooted",
+          "text": "The target is immobilized until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h33",
+      "effects": {
+        "bludgeoning": {
+          "title": "Knockout Blow",
+          "text": "The target must succeed at a Fortitude save (your class or spell DC) or fall unconscious for 1 round (it wakes if it takes damage). On a success, it is stunned 1."
+        },
+        "piercing": {
+          "title": "Pierced Eye",
+          "text": "The target must succeed at a Fortitude save (your class or spell DC) or be blinded until it receives healing (dazzled for 1 minute on a success)."
+        },
+        "slashing": {
+          "title": "Hand Off",
+          "text": "The target must succeed at a Fortitude save (your class or spell DC) or lose the use of one hand until it receives healing; it drops what that hand held. On a success, it drops one held item."
+        },
+        "magic": {
+          "title": "Petrifying Touch",
+          "text": "The target is slowed 1 for 1 minute unless it succeeds at a Fortitude save (your class or spell DC) (slowed 1 until the end of its next turn on a success)."
+        }
+      }
+    },
+    {
+      "id": "h34",
+      "effects": {
+        "bludgeoning": {
+          "title": "Tumbling Hit",
+          "text": "The target is pushed 10 feet away from you and knocked prone."
+        },
+        "piercing": {
+          "title": "Spinning Shot",
+          "text": "The target is turned around: it is off-guard to all creatures until the start of its next turn."
+        },
+        "slashing": {
+          "title": "Pommel Follow-Up",
+          "text": "Make a Strike against the target with the weapon's pommel or an unarmed attack, which doesn't count toward your multiple attack penalty."
+        },
+        "magic": {
+          "title": "Repulsion",
+          "text": "The target is pushed 15 feet away from you."
+        }
+      }
+    },
+    {
+      "id": "h35",
+      "effects": {
+        "bludgeoning": {
+          "title": "Breathless",
+          "text": "The target can't speak or hold its breath until the end of its next turn, and it is slowed 1 for 1 round."
+        },
+        "piercing": {
+          "title": "Lung Shot",
+          "text": "The target is fatigued and can't hold its breath until it receives healing."
+        },
+        "slashing": {
+          "title": "Chest Wound",
+          "text": "The target takes 1d8 persistent bleed damage and is fatigued while it lasts."
+        },
+        "magic": {
+          "title": "Suffocating Smoke",
+          "text": "The target is sickened 1 and dazzled until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h36",
+      "effects": {
+        "bludgeoning": {
+          "title": "Stunning Strike",
+          "text": "The target is stunned 2."
+        },
+        "piercing": {
+          "title": "Paralyzing Nerve",
+          "text": "The target is slowed 1 for 1 minute."
+        },
+        "slashing": {
+          "title": "Spinal Cut",
+          "text": "The target is slowed 1 until the end of its next turn and clumsy 1 for 1 minute."
+        },
+        "magic": {
+          "title": "Time Hiccup",
+          "text": "The target is slowed 1 for 1 minute unless it succeeds at a Will save (your class or spell DC) (slowed 1 until the end of its next turn on a success)."
+        }
+      }
+    },
+    {
+      "id": "h37",
+      "effects": {
+        "bludgeoning": {
+          "title": "Broken Nose",
+          "text": "The target is dazzled until the end of its next turn and sickened 1."
+        },
+        "piercing": {
+          "title": "Grazing Shot",
+          "text": "The attack deals 1d6 extra precision damage."
+        },
+        "slashing": {
+          "title": "Scalp Wound",
+          "text": "The target takes 1d6 persistent bleed damage and is dazzled while it lasts."
+        },
+        "magic": {
+          "title": "Afterimage",
+          "text": "The target is dazzled for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "h38",
+      "effects": {
+        "bludgeoning": {
+          "title": "Pulped",
+          "text": "The target takes 1d6 extra bludgeoning damage and is off-guard until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Impaled",
+          "text": "The target takes 2d6 persistent bleed damage and is immobilized while you keep hold of the weapon."
+        },
+        "slashing": {
+          "title": "Flayed",
+          "text": "The target takes 1d6 persistent bleed damage and is enfeebled 1 while it lasts."
+        },
+        "magic": {
+          "title": "Corrosive Splash",
+          "text": "The target takes 1d6 persistent acid damage and a –1 circumstance penalty to AC until its armor is repaired."
+        }
+      }
+    },
+    {
+      "id": "h39",
+      "effects": {
+        "bludgeoning": {
+          "title": "Shield Arm",
+          "text": "The target can't Raise a Shield until the end of its next turn and is enfeebled 1 for 1 round."
+        },
+        "piercing": {
+          "title": "Gap in the Armor",
+          "text": "The target takes a –2 circumstance penalty to AC until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Sundered Gear",
+          "text": "One item the target wears or holds (your choice) takes damage equal to the attack's damage; Hardness applies."
+        },
+        "magic": {
+          "title": "Rust and Rot",
+          "text": "The target's armor or a held metal item takes 2d6 damage, ignoring Hardness."
+        }
+      }
+    },
+    {
+      "id": "h40",
+      "effects": {
+        "bludgeoning": {
+          "title": "Dizzying Blow",
+          "text": "The target is off-guard until the end of its next turn, and each time it Strides, it must succeed at a DC 5 flat check or fall prone."
+        },
+        "piercing": {
+          "title": "Inner Ear",
+          "text": "The target is clumsy 1 and off-guard until the end of its next turn."
+        },
+        "slashing": {
+          "title": "Lost Footing",
+          "text": "The target is knocked prone."
+        },
+        "magic": {
+          "title": "Disorienting Burst",
+          "text": "The target is confused until the start of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h41",
+      "effects": {
+        "bludgeoning": {
+          "title": "Cracked Skull",
+          "text": "The target is stupefied 2 for 1 minute."
+        },
+        "piercing": {
+          "title": "Brain Shot",
+          "text": "The target is stupefied 1 and stunned 1."
+        },
+        "slashing": {
+          "title": "Head Wound",
+          "text": "The target takes 1d6 persistent bleed damage and is stupefied 1 while it lasts."
+        },
+        "magic": {
+          "title": "Psychic Backlash",
+          "text": "The target takes 1d6 mental damage at the start of each of its turns for 1 minute; a successful Will save (your class or spell DC) at the end of its turn ends the effect."
+        }
+      }
+    },
+    {
+      "id": "h42",
+      "effects": {
+        "bludgeoning": {
+          "title": "Momentum",
+          "text": "You can Stride or Step as a free action, as long as you end adjacent to the target."
+        },
+        "piercing": {
+          "title": "Quick Reload",
+          "text": "You can Interact to reload or draw a weapon as a free action."
+        },
+        "slashing": {
+          "title": "Flowing Strike",
+          "text": "Your next Strike this turn takes a multiple attack penalty one step lower."
+        },
+        "magic": {
+          "title": "Arcane Echo",
+          "text": "You gain a +1 status bonus to your next spell attack roll or spell DC before the end of your next turn."
+        }
+      }
+    },
+    {
+      "id": "h43",
+      "effects": {
+        "bludgeoning": {
+          "title": "Shatter Bones",
+          "text": "The target is enfeebled 2 until it receives healing."
+        },
+        "piercing": {
+          "title": "Organ Hit",
+          "text": "The target is sickened 1 and takes 1d6 persistent bleed damage. It can't reduce sickened while bleeding."
+        },
+        "slashing": {
+          "title": "Severed Muscle",
+          "text": "The target is enfeebled 1 and clumsy 1 until it receives healing."
+        },
+        "magic": {
+          "title": "Withered Limb",
+          "text": "The target is enfeebled 2 for 1 minute."
+        }
+      }
+    },
+    {
+      "id": "h44",
+      "effects": {
+        "bludgeoning": {
+          "title": "Flattened",
+          "text": "The target is knocked prone and off-guard, and it takes 1d6 extra bludgeoning damage if it is Small or smaller."
+        },
+        "piercing": {
+          "title": "Pinning Shot",
+          "text": "The target can't move away from you on its next turn without first using an Interact action."
+        },
+        "slashing": {
+          "title": "Cut Off",
+          "text": "The target can't use move actions to move away from you until the end of its next turn."
+        },
+        "magic": {
+          "title": "Binding Light",
+          "text": "The target is grabbed by magical force until the end of its next turn (Escape DC: your class or spell DC)."
+        }
+      }
+    },
+    {
+      "id": "h45",
+      "effects": {
+        "bludgeoning": {
+          "title": "Echoing Blow",
+          "text": "Until the end of its next turn, the target takes 1d6 bludgeoning damage each time it uses a manipulate action."
+        },
+        "piercing": {
+          "title": "Splinter",
+          "text": "The target takes 1d4 persistent bleed damage that also deals 1d4 piercing damage whenever it Strides."
+        },
+        "slashing": {
+          "title": "Bleeding Freely",
+          "text": "The target takes 1d6 persistent bleed damage, and healing it receives is reduced by 5 while the bleeding lasts."
+        },
+        "magic": {
+          "title": "Mana Burn",
+          "text": "If the target can cast spells, it takes damage equal to twice the rank of its highest-rank spell slot or spell; otherwise, it's stupefied 1 until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h46",
+      "effects": {
+        "bludgeoning": {
+          "title": "Unbalanced",
+          "text": "The target is off-guard and takes a –2 circumstance penalty to Reflex saves until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Pain Spike",
+          "text": "The target is stunned 1."
+        },
+        "slashing": {
+          "title": "Twisting Blade",
+          "text": "The attack deals 1d6 extra damage, and the target is clumsy 1 until the end of its next turn."
+        },
+        "magic": {
+          "title": "Dispelling Strike",
+          "text": "One spell effect on the target with a duration (your choice) ends unless its rank is higher than half your level rounded up."
+        }
+      }
+    },
+    {
+      "id": "h47",
+      "effects": {
+        "bludgeoning": {
+          "title": "Wicked Wallop",
+          "text": "The attack deals 2d6 extra bludgeoning damage."
+        },
+        "piercing": {
+          "title": "Perfect Shot",
+          "text": "The attack deals 2d6 extra precision damage."
+        },
+        "slashing": {
+          "title": "Brutal Hew",
+          "text": "The attack deals 2d6 extra slashing damage."
+        },
+        "magic": {
+          "title": "Amplified",
+          "text": "The attack deals 2d6 extra damage of the same type."
+        }
+      }
+    },
+    {
+      "id": "h48",
+      "effects": {
+        "bludgeoning": {
+          "title": "Head Ringer",
+          "text": "The target is deafened and stupefied 1 until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Arrow in the Knee",
+          "text": "The target takes a –10-foot circumstance penalty to its Speeds until the weapon or ammunition is removed with an Interact action."
+        },
+        "slashing": {
+          "title": "Hilt Deep",
+          "text": "The target is off-guard and takes 1d6 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Flashbang",
+          "text": "The target is blinded until the start of its next turn and deafened until the end of its next turn."
+        }
+      }
+    },
+    {
+      "id": "h49",
+      "effects": {
+        "bludgeoning": {
+          "title": "Bone Crusher",
+          "text": "The target must succeed at a Fortitude save (your class or spell DC) or be enfeebled 2 and slowed 1 until it receives healing (enfeebled 1 for 1 minute on a success)."
+        },
+        "piercing": {
+          "title": "Fatal Point",
+          "text": "If the target has 10 Hit Points or fewer per level after this attack, it must succeed at a Fortitude save (your class or spell DC) or die. On a success, it is stunned 1."
+        },
+        "slashing": {
+          "title": "Beheading",
+          "text": "If the target has a head and 10 Hit Points or fewer per level after this attack, it must succeed at a Fortitude save (your class or spell DC) or die. On a success, it takes 2d6 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Disintegrating Strike",
+          "text": "If this attack reduces the target to 0 Hit Points, it is reduced to ash. Otherwise, it is drained 2."
+        }
+      }
+    },
+    {
+      "id": "h50",
+      "effects": {
+        "bludgeoning": {
+          "title": "Earthshaker",
+          "text": "The target and each creature adjacent to it must succeed at a Reflex save (your class or spell DC) or fall prone."
+        },
+        "piercing": {
+          "title": "Through and Through",
+          "text": "The attack also hits a creature directly behind the target in a line, which takes the weapon's damage dice (not doubled)."
+        },
+        "slashing": {
+          "title": "Sweeping Cut",
+          "text": "Each enemy adjacent to the target takes damage equal to the weapon's damage dice (not doubled)."
+        },
+        "magic": {
+          "title": "Spreading Energy",
+          "text": "Each creature adjacent to the target takes damage equal to the number of damage dice of the attack, of the same type."
+        }
+      }
+    },
+    {
+      "id": "h51",
+      "effects": {
+        "bludgeoning": {
+          "title": "Unsteady",
+          "text": "The target is off-guard until the end of its next turn."
+        },
+        "piercing": {
+          "title": "Sting",
+          "text": "The target takes 1d4 persistent bleed damage."
+        },
+        "slashing": {
+          "title": "Nick",
+          "text": "The target takes 1d4 persistent bleed damage."
+        },
+        "magic": {
+          "title": "Spark",
+          "text": "The target takes 1d4 persistent damage of the attack's type."
+        }
+      }
+    },
+    {
+      "id": "h52",
+      "effects": {
+        "bludgeoning": {
+          "title": "Legendary Smash",
+          "text": "The target is stunned 1, knocked prone and pushed 10 feet away from you."
+        },
+        "piercing": {
+          "title": "Legendary Shot",
+          "text": "Triple the weapon's damage dice instead of doubling them, and the target takes 1d6 persistent bleed damage."
+        },
+        "slashing": {
+          "title": "Legendary Cut",
+          "text": "Triple the weapon's damage dice instead of doubling them, and the target is off-guard until the end of its next turn."
+        },
+        "magic": {
+          "title": "Legendary Blast",
+          "text": "Triple the damage dice instead of doubling them, and the target is dazzled until the end of its next turn."
+        }
+      }
+    }
+  ]
+}

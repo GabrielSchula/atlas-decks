@@ -1,9 +1,9 @@
 {
   "id": "atlas-decks",
   "name": "Atlas Decks",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "minAppVersion": "1.8.7",
-  "description": "Critical hit and critical fumble deck for Atlas VTT: tray button, a 3D deck over the map with a card-flip animation, a deck editor and natural 20/1 auto-trigger.",
+  "description": "Critical hit and critical fumble decks for Atlas VTT: two complete 52-card decks (English and Portuguese, CC0), a 3D deck over the map with a card-flip animation, a deck editor and natural 20/1 auto-trigger.",
   "author": "GabrielSchula",
   "authorUrl": "https://github.com/GabrielSchula",
   "isDesktopOnly": true

@@ -1,0 +1,1119 @@
+{
+  "schemaVersion": 1,
+  "id": "critical-hits-pt",
+  "name": "Acertos Críticos",
+  "subtitle": "Baralho aberto de acertos críticos para PF2e (CC0)",
+  "theme": "gold",
+  "categories": [
+    {
+      "id": "bludgeoning",
+      "name": "Contundente"
+    },
+    {
+      "id": "piercing",
+      "name": "Perfurante"
+    },
+    {
+      "id": "slashing",
+      "name": "Cortante"
+    },
+    {
+      "id": "magic",
+      "name": "Bomba ou magia"
+    }
+  ],
+  "cards": [
+    {
+      "id": "h01",
+      "effects": {
+        "bludgeoning": {
+          "title": "Golpe Retumbante",
+          "text": "O alvo fica atordoado 1."
+        },
+        "piercing": {
+          "title": "Nervo Atingido",
+          "text": "O alvo fica desajeitado 1 até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Talho Raso",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Estática Arcana",
+          "text": "O alvo fica estupefato 1 até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h02",
+      "effects": {
+        "bludgeoning": {
+          "title": "Derrubado",
+          "text": "O alvo fica prostrado."
+        },
+        "piercing": {
+          "title": "Pela Brecha",
+          "text": "O alvo fica desprevenido até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Jarrete Cortado",
+          "text": "O alvo sofre –10 ft de penalidade de estado em todas as Velocidades por 1 minuto."
+        },
+        "magic": {
+          "title": "Clarão Ofuscante",
+          "text": "O alvo fica ofuscado até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h03",
+      "effects": {
+        "bludgeoning": {
+          "title": "Costela Trincada",
+          "text": "O alvo fica enfraquecido 1 por 1 minuto."
+        },
+        "piercing": {
+          "title": "Ponta Cravada",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento, que não termina enquanto a arma ou munição continuar cravada; tirá-la leva uma ação de Interagir."
+        },
+        "slashing": {
+          "title": "Ferida Aberta",
+          "text": "O alvo sofre 1 de dano persistente de sangramento por dado de dano da arma."
+        },
+        "magic": {
+          "title": "Energia Residual",
+          "text": "O alvo sofre 1d6 de dano persistente do mesmo tipo do ataque."
+        }
+      }
+    },
+    {
+      "id": "h04",
+      "effects": {
+        "bludgeoning": {
+          "title": "Arremessado",
+          "text": "O alvo é empurrado 10 ft diretamente para longe de você."
+        },
+        "piercing": {
+          "title": "Preso no Lugar",
+          "text": "O alvo fica imobilizado até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Braço da Arma",
+          "text": "O alvo deixa cair um item que esteja segurando, à sua escolha, no espaço dele."
+        },
+        "magic": {
+          "title": "Ouvidos Zunindo",
+          "text": "O alvo fica ensurdecido por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "h05",
+      "effects": {
+        "bludgeoning": {
+          "title": "Sem Fôlego",
+          "text": "O alvo fica lento 1 até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Pulmão Perfurado",
+          "text": "O alvo fica enjoado 1 e não consegue falar mais alto que um sussurro até deixar de estar enjoado."
+        },
+        "slashing": {
+          "title": "Jato Carmesim",
+          "text": "O alvo sofre 1d8 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Choque Mental",
+          "text": "O alvo fica estupefato 2 até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h06",
+      "effects": {
+        "bludgeoning": {
+          "title": "Armadura Amassada",
+          "text": "O alvo sofre –1 de penalidade de circunstância na CA até gastar 1 minuto ajeitando a armadura."
+        },
+        "piercing": {
+          "title": "Na Articulação",
+          "text": "O alvo fica desajeitado 2 até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Correia Cortada",
+          "text": "A armadura do alvo escorrega: ele fica desprevenido até gastar uma ação de Interagir para ajeitá-la."
+        },
+        "magic": {
+          "title": "Carne Queimada",
+          "text": "O alvo não pode recuperar Pontos de Vida até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h07",
+      "effects": {
+        "bludgeoning": {
+          "title": "Crânio Abalado",
+          "text": "O alvo precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou fica atordoado 2 (atordoado 1 num sucesso)."
+        },
+        "piercing": {
+          "title": "No Olho",
+          "text": "O alvo precisa passar num salvamento de Reflexos (sua CD de classe ou de magia), ou fica cegado até o fim do próximo turno dele (ofuscado num sucesso)."
+        },
+        "slashing": {
+          "title": "Corte na Testa",
+          "text": "O sangue escorre nos olhos do alvo: ele fica ofuscado até gastar uma ação de Interagir para limpá-los."
+        },
+        "magic": {
+          "title": "Sentidos Sobrecarregados",
+          "text": "O alvo fica ofuscado e ensurdecido até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h08",
+      "effects": {
+        "bludgeoning": {
+          "title": "Sino Tocado",
+          "text": "O alvo fica desprevenido e não pode usar reações até o início do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Perfuração Funda",
+          "text": "O ataque causa 1 dado de dano adicional da arma."
+        },
+        "slashing": {
+          "title": "Corte Limpo",
+          "text": "O ataque causa 1 dado de dano adicional da arma."
+        },
+        "magic": {
+          "title": "Poder Crescente",
+          "text": "O ataque causa 1 dado de dano adicional do mesmo tipo."
+        }
+      }
+    },
+    {
+      "id": "h09",
+      "effects": {
+        "bludgeoning": {
+          "title": "Dedos Quebrados",
+          "text": "O alvo fica enfraquecido 1 e sofre –2 de penalidade de circunstância em ataques com as mãos por 1 minuto."
+        },
+        "piercing": {
+          "title": "Atravessou a Mão",
+          "text": "O alvo deixa cair um item que esteja segurando, à sua escolha, e fica enfraquecido 1 até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Tendão Rompido",
+          "text": "O alvo fica desajeitado 1 por 1 minuto."
+        },
+        "magic": {
+          "title": "Descarga Entorpecente",
+          "text": "O alvo fica desajeitado 1 e enfraquecido 1 até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h10",
+      "effects": {
+        "bludgeoning": {
+          "title": "Gira no Lugar",
+          "text": "O alvo fica desprevenido até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Artéria Atingida",
+          "text": "O alvo sofre 2d6 de dano persistente de sangramento."
+        },
+        "slashing": {
+          "title": "Desequilibrado",
+          "text": "O alvo fica desprevenido até o fim do próximo turno dele."
+        },
+        "magic": {
+          "title": "Foco Rompido",
+          "text": "Até o fim do próximo turno dele, o alvo precisa ser bem-sucedido num teste simples CD 5 para Conjurar uma Magia, ou a magia se perde."
+        }
+      }
+    },
+    {
+      "id": "h11",
+      "effects": {
+        "bludgeoning": {
+          "title": "Escudo Estilhaçado",
+          "text": "Se o alvo estiver com um escudo, o escudo sofre o dano do seu ataque (a Dureza se aplica). Senão, ele fica desprevenido até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Pregado no Chão",
+          "text": "Se o alvo estiver prostrado, fica imobilizado até Escapar (sua CD de classe ou de magia). Senão, fica prostrado."
+        },
+        "slashing": {
+          "title": "Golpe Que Segue",
+          "text": "Faça um Golpe com a mesma arma contra outro inimigo adjacente ao alvo, se houver. Ele não conta para a sua penalidade por ataques múltiplos."
+        },
+        "magic": {
+          "title": "Arco de Poder",
+          "text": "Outra criatura à sua escolha a até 10 ft do alvo sofre dano igual à metade do dano do ataque."
+        }
+      }
+    },
+    {
+      "id": "h12",
+      "effects": {
+        "bludgeoning": {
+          "title": "Dentes Soltos",
+          "text": "O alvo fica enjoado 1 e não consegue falar direito até o fim do próximo turno dele: não pode usar ações auditivas nem linguísticas."
+        },
+        "piercing": {
+          "title": "Garganta Perfurada",
+          "text": "Até o fim do próximo turno dele, o alvo precisa ser bem-sucedido num teste simples CD 5 para usar uma ação linguística ou Conjurar uma Magia que exija fala."
+        },
+        "slashing": {
+          "title": "Corte no Pescoço",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento e só consegue sussurrar enquanto sangra."
+        },
+        "magic": {
+          "title": "Silenciado",
+          "text": "O alvo não consegue falar até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h13",
+      "effects": {
+        "bludgeoning": {
+          "title": "Concussão",
+          "text": "O alvo fica estupefato 1 por 1 minuto."
+        },
+        "piercing": {
+          "title": "Na Barriga",
+          "text": "O alvo fica enjoado 2."
+        },
+        "slashing": {
+          "title": "Estripado",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento e fica enjoado 1."
+        },
+        "magic": {
+          "title": "Explosão Nauseante",
+          "text": "O alvo fica enjoado 1 e lento 1 até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h14",
+      "effects": {
+        "bludgeoning": {
+          "title": "Esparramado",
+          "text": "O alvo é empurrado 5 ft para longe de você e fica prostrado."
+        },
+        "piercing": {
+          "title": "Joelho Atingido",
+          "text": "O alvo fica prostrado e sofre –5 ft de penalidade de circunstância em todas as Velocidades por 1 minuto."
+        },
+        "slashing": {
+          "title": "Ferida na Perna",
+          "text": "O alvo sofre –10 ft de penalidade de circunstância em todas as Velocidades até receber cura."
+        },
+        "magic": {
+          "title": "Jogado ao Chão",
+          "text": "O alvo fica prostrado."
+        }
+      }
+    },
+    {
+      "id": "h15",
+      "effects": {
+        "bludgeoning": {
+          "title": "Impacto Esmagador",
+          "text": "Triplique os dados de dano da arma em vez de dobrá-los."
+        },
+        "piercing": {
+          "title": "Ponto Vital",
+          "text": "Triplique os dados de dano da arma em vez de dobrá-los."
+        },
+        "slashing": {
+          "title": "Corte Mortal",
+          "text": "Triplique os dados de dano da arma em vez de dobrá-los."
+        },
+        "magic": {
+          "title": "Sobrecarga",
+          "text": "Triplique os dados de dano da magia ou bomba em vez de dobrá-los."
+        }
+      }
+    },
+    {
+      "id": "h16",
+      "effects": {
+        "bludgeoning": {
+          "title": "Cambaleante",
+          "text": "O alvo fica lento 1 até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "No Ombro",
+          "text": "O alvo sofre –2 de penalidade de circunstância nas jogadas de ataque até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Corte no Braço",
+          "text": "O alvo fica enfraquecido 1 até o fim do próximo turno dele."
+        },
+        "magic": {
+          "title": "Determinação Abalada",
+          "text": "O alvo fica assustado 1."
+        }
+      }
+    },
+    {
+      "id": "h17",
+      "effects": {
+        "bludgeoning": {
+          "title": "Osso Machucado",
+          "text": "O alvo fica drenado 1."
+        },
+        "piercing": {
+          "title": "Sangria",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento. A CD para encerrá-lo é 20 em vez de 15."
+        },
+        "slashing": {
+          "title": "Sangue Perdido",
+          "text": "O alvo fica drenado 1."
+        },
+        "magic": {
+          "title": "Sanguessuga",
+          "text": "O alvo fica drenado 1, e você recebe Pontos de Vida temporários iguais ao seu nível por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "h18",
+      "effects": {
+        "bludgeoning": {
+          "title": "Guarda Quebrada",
+          "text": "O alvo fica desprevenido contra o seu próximo ataque antes do fim do seu próximo turno."
+        },
+        "piercing": {
+          "title": "Fraqueza Exposta",
+          "text": "O próximo ataque de um aliado seu contra o alvo antes do fim do seu próximo turno recebe +2 de bônus de circunstância."
+        },
+        "slashing": {
+          "title": "Abertura Criada",
+          "text": "O alvo fica desprevenido contra os seus aliados até o início do seu próximo turno."
+        },
+        "magic": {
+          "title": "Marcado pela Magia",
+          "text": "O alvo brilha: não pode ficar oculto nem invisível, nem se beneficiar disso, até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h19",
+      "effects": {
+        "bludgeoning": {
+          "title": "Vacilante",
+          "text": "O alvo perde 1 ação no próximo turno dele (fica atordoado 1)."
+        },
+        "piercing": {
+          "title": "Lança de Dor",
+          "text": "O alvo fica assustado 1 e não pode reduzir o valor de assustado para menos de 1 até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Ferida Assustadora",
+          "text": "O alvo fica assustado 2."
+        },
+        "magic": {
+          "title": "Demonstração Aterradora",
+          "text": "O alvo e cada inimigo a até 10 ft dele que viu o ataque ficam assustados 1."
+        }
+      }
+    },
+    {
+      "id": "h20",
+      "effects": {
+        "bludgeoning": {
+          "title": "Esmagado no Chão",
+          "text": "O alvo fica prostrado e não pode Levantar-se até o fim do próximo turno dele, a menos que passe num teste de Atletismo (sua CD de classe ou de magia)."
+        },
+        "piercing": {
+          "title": "Pregado na Parede",
+          "text": "Se o alvo estiver junto de uma parede ou objeto grande, fica imobilizado até Escapar (sua CD de classe ou de magia). Senão, fica desprevenido até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Corte nas Costas",
+          "text": "O alvo fica desprevenido e sofre 1d4 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Onda de Gravidade",
+          "text": "O alvo fica prostrado e é empurrado 5 ft para longe de você."
+        }
+      }
+    },
+    {
+      "id": "h21",
+      "effects": {
+        "bludgeoning": {
+          "title": "Zonzo",
+          "text": "O alvo fica estupefato 1 e desprevenido até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Haste Tremendo",
+          "text": "O alvo sofre 1d4 de dano persistente de sangramento e fica desajeitado 1 enquanto sangrar."
+        },
+        "slashing": {
+          "title": "Dedo Arrancado",
+          "text": "O alvo fica desajeitado 1 até receber cura e sofre –1 de penalidade de circunstância em testes de Ladroagem."
+        },
+        "magic": {
+          "title": "Azarado",
+          "text": "O alvo sofre –1 de penalidade de estado nos salvamentos por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "h22",
+      "effects": {
+        "bludgeoning": {
+          "title": "Surrado",
+          "text": "O alvo fica fatigado até descansar por 10 minutos."
+        },
+        "piercing": {
+          "title": "Dor Que Fica",
+          "text": "O alvo fica enfraquecido 1 até receber cura."
+        },
+        "slashing": {
+          "title": "Ferida Exaustiva",
+          "text": "O alvo fica fatigado até receber cura."
+        },
+        "magic": {
+          "title": "Toque Drenante",
+          "text": "O alvo fica enfraquecido 1 e drenado 1."
+        }
+      }
+    },
+    {
+      "id": "h23",
+      "effects": {
+        "bludgeoning": {
+          "title": "Arma Arremessada",
+          "text": "O alvo deixa cair uma arma que esteja segurando; ela cai a 10 ft dali, na direção que você escolher."
+        },
+        "piercing": {
+          "title": "No Pulso",
+          "text": "O alvo deixa cair um item que esteja segurando, à sua escolha."
+        },
+        "slashing": {
+          "title": "Corte Desarmante",
+          "text": "O alvo deixa cair uma arma que esteja segurando e sofre 1d4 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Metal Quente",
+          "text": "O alvo deixa cair um item de metal que esteja segurando, a menos que aceite sofrer 1d6 de dano de fogo para continuar com ele."
+        }
+      }
+    },
+    {
+      "id": "h24",
+      "effects": {
+        "bludgeoning": {
+          "title": "Mão Pesada",
+          "text": "O alvo fica lento 1 por 1 rodada e enfraquecido 1 até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Espetado",
+          "text": "O alvo fica imobilizado e desprevenido até o fim do próximo turno dele, enquanto você continuar segurando a arma. Se soltar, o efeito termina."
+        },
+        "slashing": {
+          "title": "Ferida Irregular",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento e fica desprevenido até o fim do próximo turno dele."
+        },
+        "magic": {
+          "title": "Chamas Pegajosas",
+          "text": "O alvo sofre 2d6 de dano persistente de fogo, ou do tipo do ataque se não for fogo."
+        }
+      }
+    },
+    {
+      "id": "h25",
+      "effects": {
+        "bludgeoning": {
+          "title": "Garganta Esmagada",
+          "text": "O alvo fica enjoado 1 e precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou não consegue respirar nem falar até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "No Coração",
+          "text": "Se este ataque não deixar o alvo com 0 Pontos de Vida, ele sofre 2d6 de dano persistente de sangramento. Uma criatura sem coração sofre 1d6 de dano adicional em vez disso."
+        },
+        "slashing": {
+          "title": "Laceração Profunda",
+          "text": "O alvo sofre 2d6 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Alma Chamuscada",
+          "text": "O alvo fica drenado 1 e estupefato 1 por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "h26",
+      "effects": {
+        "bludgeoning": {
+          "title": "Trovoada",
+          "text": "O alvo e cada criatura adjacente a ele ficam ensurdecidos até o fim do próximo turno do alvo."
+        },
+        "piercing": {
+          "title": "Ricochete",
+          "text": "Outra criatura à sua escolha a até 15 ft do alvo sofre dano igual aos dados de dano da arma (sem dobrar)."
+        },
+        "slashing": {
+          "title": "Lâmina Giratória",
+          "text": "Cada inimigo adjacente a você, além do alvo, sofre dano igual ao seu modificador de Força."
+        },
+        "magic": {
+          "title": "Reação em Cadeia",
+          "text": "Outra criatura a até 10 ft do alvo sofre dano igual aos dados de dano da magia ou bomba (sem dobrar), do mesmo tipo."
+        }
+      }
+    },
+    {
+      "id": "h27",
+      "effects": {
+        "bludgeoning": {
+          "title": "Queixo Quebrado",
+          "text": "O alvo fica atordoado 1 e não consegue falar até receber cura."
+        },
+        "piercing": {
+          "title": "Bochecha Perfurada",
+          "text": "O alvo fica enjoado 1 e sofre –2 de penalidade de circunstância em Dissimulação, Diplomacia e Performance até receber cura."
+        },
+        "slashing": {
+          "title": "Orelha Cortada",
+          "text": "O alvo sofre 1d4 de dano persistente de sangramento e –2 de penalidade de estado em testes de Percepção baseados em audição até receber cura."
+        },
+        "magic": {
+          "title": "Raio Definhante",
+          "text": "O alvo fica enfraquecido 2 até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h28",
+      "effects": {
+        "bludgeoning": {
+          "title": "Sem Chão",
+          "text": "O alvo é empurrado 5 ft e fica prostrado. Se bater numa parede ou criatura, sofre 1d6 de dano contundente."
+        },
+        "piercing": {
+          "title": "Pé Pregado",
+          "text": "O alvo fica imobilizado até usar uma ação de Interagir para se soltar."
+        },
+        "slashing": {
+          "title": "Corte no Tornozelo",
+          "text": "O alvo sofre –10 ft de penalidade de circunstância em todas as Velocidades até o fim do próximo turno dele e 1d4 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Membros Congelados",
+          "text": "O alvo fica lento 1 até o fim do próximo turno dele e sofre –10 ft de penalidade de estado em todas as Velocidades por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "h29",
+      "effects": {
+        "bludgeoning": {
+          "title": "Abalado",
+          "text": "O alvo sofre –2 de penalidade de estado em Vontade até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Dor Que Distrai",
+          "text": "O alvo sofre –2 de penalidade de estado em Percepção e em Vontade até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Corte Ardido",
+          "text": "O alvo sofre –2 de penalidade de circunstância na próxima jogada de ataque antes do fim do próximo turno dele."
+        },
+        "magic": {
+          "title": "Névoa Mental",
+          "text": "O alvo fica confuso até o fim do próximo turno dele, a menos que passe num salvamento de Vontade (sua CD de classe ou de magia)."
+        }
+      }
+    },
+    {
+      "id": "h30",
+      "effects": {
+        "bludgeoning": {
+          "title": "Achatado",
+          "text": "O alvo fica prostrado e atordoado 1."
+        },
+        "piercing": {
+          "title": "Dois Buracos",
+          "text": "O ataque causa 1d6 de dano adicional de precisão, e o alvo sofre 1d4 de dano persistente de sangramento."
+        },
+        "slashing": {
+          "title": "Ferimento Leve",
+          "text": "O alvo sofre 1d4 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Estática Grudenta",
+          "text": "O alvo sofre 1d6 de dano persistente de eletricidade e fica desajeitado 1 enquanto durar."
+        }
+      }
+    },
+    {
+      "id": "h31",
+      "effects": {
+        "bludgeoning": {
+          "title": "Orgulho Ferido",
+          "text": "O alvo fica assustado 1 e sofre –1 de penalidade de circunstância em ataques contra você até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Ferida Provocante",
+          "text": "No próximo turno dele, o alvo sofre –2 de penalidade de circunstância em ataques contra criaturas que não sejam você."
+        },
+        "slashing": {
+          "title": "Corte Humilhante",
+          "text": "O alvo fica assustado 1, e você pode tentar Desmoralizá-lo como ação gratuita."
+        },
+        "magic": {
+          "title": "Maldição Sugadora",
+          "text": "O alvo fica desajeitado 1, enfraquecido 1 e estupefato 1 até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h32",
+      "effects": {
+        "bludgeoning": {
+          "title": "Joelho Esmagado",
+          "text": "O alvo fica prostrado e sofre –10 ft de penalidade de circunstância em todas as Velocidades até receber cura."
+        },
+        "piercing": {
+          "title": "Pé Atingido",
+          "text": "O alvo sofre –15 ft de penalidade de circunstância em todas as Velocidades até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Corte Incapacitante",
+          "text": "O alvo fica desajeitado 1 e sofre –10 ft de penalidade de circunstância em todas as Velocidades por 1 minuto."
+        },
+        "magic": {
+          "title": "Enraizado",
+          "text": "O alvo fica imobilizado até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h33",
+      "effects": {
+        "bludgeoning": {
+          "title": "Nocaute",
+          "text": "O alvo precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou fica inconsciente por 1 rodada (acorda se sofrer dano). Num sucesso, fica atordoado 1."
+        },
+        "piercing": {
+          "title": "Olho Perfurado",
+          "text": "O alvo precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou fica cegado até receber cura (ofuscado por 1 minuto num sucesso)."
+        },
+        "slashing": {
+          "title": "Mão Decepada",
+          "text": "O alvo precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou perde o uso de uma mão até receber cura e deixa cair o que ela segurava. Num sucesso, deixa cair um item que esteja segurando."
+        },
+        "magic": {
+          "title": "Toque Petrificante",
+          "text": "O alvo fica lento 1 por 1 minuto, a menos que passe num salvamento de Fortitude (sua CD de classe ou de magia) (lento 1 até o fim do próximo turno dele num sucesso)."
+        }
+      }
+    },
+    {
+      "id": "h34",
+      "effects": {
+        "bludgeoning": {
+          "title": "Rolando Longe",
+          "text": "O alvo é empurrado 10 ft para longe de você e fica prostrado."
+        },
+        "piercing": {
+          "title": "Gira com o Impacto",
+          "text": "O alvo vira de costas: fica desprevenido contra todas as criaturas até o início do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Golpe de Pomo",
+          "text": "Faça um Golpe contra o alvo com o pomo da arma ou um ataque desarmado, que não conta para a sua penalidade por ataques múltiplos."
+        },
+        "magic": {
+          "title": "Repulsão",
+          "text": "O alvo é empurrado 15 ft para longe de você."
+        }
+      }
+    },
+    {
+      "id": "h35",
+      "effects": {
+        "bludgeoning": {
+          "title": "Sem Ar",
+          "text": "O alvo não consegue falar nem prender a respiração até o fim do próximo turno dele, e fica lento 1 por 1 rodada."
+        },
+        "piercing": {
+          "title": "No Pulmão",
+          "text": "O alvo fica fatigado e não consegue prender a respiração até receber cura."
+        },
+        "slashing": {
+          "title": "Ferida no Peito",
+          "text": "O alvo sofre 1d8 de dano persistente de sangramento e fica fatigado enquanto durar."
+        },
+        "magic": {
+          "title": "Fumaça Sufocante",
+          "text": "O alvo fica enjoado 1 e ofuscado até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h36",
+      "effects": {
+        "bludgeoning": {
+          "title": "Golpe Paralisante",
+          "text": "O alvo fica atordoado 2."
+        },
+        "piercing": {
+          "title": "Nervo Paralisante",
+          "text": "O alvo fica lento 1 por 1 minuto."
+        },
+        "slashing": {
+          "title": "Corte na Espinha",
+          "text": "O alvo fica lento 1 até o fim do próximo turno dele e desajeitado 1 por 1 minuto."
+        },
+        "magic": {
+          "title": "Soluço no Tempo",
+          "text": "O alvo fica lento 1 por 1 minuto, a menos que passe num salvamento de Vontade (sua CD de classe ou de magia) (lento 1 até o fim do próximo turno dele num sucesso)."
+        }
+      }
+    },
+    {
+      "id": "h37",
+      "effects": {
+        "bludgeoning": {
+          "title": "Nariz Quebrado",
+          "text": "O alvo fica ofuscado até o fim do próximo turno dele e enjoado 1."
+        },
+        "piercing": {
+          "title": "Raspão Certeiro",
+          "text": "O ataque causa 1d6 de dano adicional de precisão."
+        },
+        "slashing": {
+          "title": "Couro Cabeludo",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento e fica ofuscado enquanto durar."
+        },
+        "magic": {
+          "title": "Imagem Residual",
+          "text": "O alvo fica ofuscado por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "h38",
+      "effects": {
+        "bludgeoning": {
+          "title": "Moído",
+          "text": "O alvo sofre 1d6 de dano contundente adicional e fica desprevenido até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Empalado",
+          "text": "O alvo sofre 2d6 de dano persistente de sangramento e fica imobilizado enquanto você segurar a arma."
+        },
+        "slashing": {
+          "title": "Esfolado",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento e fica enfraquecido 1 enquanto durar."
+        },
+        "magic": {
+          "title": "Respingo Corrosivo",
+          "text": "O alvo sofre 1d6 de dano persistente de ácido e –1 de penalidade de circunstância na CA até consertar a armadura."
+        }
+      }
+    },
+    {
+      "id": "h39",
+      "effects": {
+        "bludgeoning": {
+          "title": "Braço do Escudo",
+          "text": "O alvo não pode Erguer Escudo até o fim do próximo turno dele e fica enfraquecido 1 por 1 rodada."
+        },
+        "piercing": {
+          "title": "Fenda na Armadura",
+          "text": "O alvo sofre –2 de penalidade de circunstância na CA até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Equipamento Partido",
+          "text": "Um item que o alvo veste ou segura (à sua escolha) sofre dano igual ao do ataque; a Dureza se aplica."
+        },
+        "magic": {
+          "title": "Ferrugem e Podridão",
+          "text": "A armadura do alvo ou um item de metal que ele segura sofre 2d6 de dano, ignorando a Dureza."
+        }
+      }
+    },
+    {
+      "id": "h40",
+      "effects": {
+        "bludgeoning": {
+          "title": "Golpe Tonteante",
+          "text": "O alvo fica desprevenido até o fim do próximo turno dele, e cada vez que Andar precisa ser bem-sucedido num teste simples CD 5 ou fica prostrado."
+        },
+        "piercing": {
+          "title": "Ouvido Interno",
+          "text": "O alvo fica desajeitado 1 e desprevenido até o fim do próximo turno dele."
+        },
+        "slashing": {
+          "title": "Sem Apoio",
+          "text": "O alvo fica prostrado."
+        },
+        "magic": {
+          "title": "Explosão Desorientadora",
+          "text": "O alvo fica confuso até o início do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h41",
+      "effects": {
+        "bludgeoning": {
+          "title": "Crânio Rachado",
+          "text": "O alvo fica estupefato 2 por 1 minuto."
+        },
+        "piercing": {
+          "title": "No Cérebro",
+          "text": "O alvo fica estupefato 1 e atordoado 1."
+        },
+        "slashing": {
+          "title": "Ferida na Cabeça",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento e fica estupefato 1 enquanto durar."
+        },
+        "magic": {
+          "title": "Retorno Psíquico",
+          "text": "O alvo sofre 1d6 de dano mental no início de cada turno dele por 1 minuto; um sucesso em Vontade (sua CD de classe ou de magia) no fim do turno dele encerra o efeito."
+        }
+      }
+    },
+    {
+      "id": "h42",
+      "effects": {
+        "bludgeoning": {
+          "title": "Embalo",
+          "text": "Você pode Andar ou dar um Passo como ação gratuita, desde que termine adjacente ao alvo."
+        },
+        "piercing": {
+          "title": "Recarga Rápida",
+          "text": "Você pode Interagir para recarregar ou sacar uma arma como ação gratuita."
+        },
+        "slashing": {
+          "title": "Golpe Fluido",
+          "text": "O seu próximo Golpe neste turno sofre uma penalidade por ataques múltiplos um passo menor."
+        },
+        "magic": {
+          "title": "Eco Arcano",
+          "text": "Você recebe +1 de bônus de estado na próxima jogada de ataque com magia ou CD de magia antes do fim do seu próximo turno."
+        }
+      }
+    },
+    {
+      "id": "h43",
+      "effects": {
+        "bludgeoning": {
+          "title": "Ossos Partidos",
+          "text": "O alvo fica enfraquecido 2 até receber cura."
+        },
+        "piercing": {
+          "title": "Órgão Atingido",
+          "text": "O alvo fica enjoado 1 e sofre 1d6 de dano persistente de sangramento. Não pode reduzir o enjoo enquanto sangrar."
+        },
+        "slashing": {
+          "title": "Músculo Cortado",
+          "text": "O alvo fica enfraquecido 1 e desajeitado 1 até receber cura."
+        },
+        "magic": {
+          "title": "Membro Ressequido",
+          "text": "O alvo fica enfraquecido 2 por 1 minuto."
+        }
+      }
+    },
+    {
+      "id": "h44",
+      "effects": {
+        "bludgeoning": {
+          "title": "Esmagado",
+          "text": "O alvo fica prostrado e desprevenido, e sofre 1d6 de dano contundente adicional se for Pequeno ou menor."
+        },
+        "piercing": {
+          "title": "Tiro Que Prende",
+          "text": "No próximo turno dele, o alvo não pode se afastar de você sem antes usar uma ação de Interagir."
+        },
+        "slashing": {
+          "title": "Bloqueado",
+          "text": "O alvo não pode usar ações de movimento para se afastar de você até o fim do próximo turno dele."
+        },
+        "magic": {
+          "title": "Luz Que Prende",
+          "text": "O alvo fica agarrado por força mágica até o fim do próximo turno dele (CD para Escapar: sua CD de classe ou de magia)."
+        }
+      }
+    },
+    {
+      "id": "h45",
+      "effects": {
+        "bludgeoning": {
+          "title": "Golpe Que Ecoa",
+          "text": "Até o fim do próximo turno dele, o alvo sofre 1d6 de dano contundente cada vez que usar uma ação de manipular."
+        },
+        "piercing": {
+          "title": "Farpa",
+          "text": "O alvo sofre 1d4 de dano persistente de sangramento, e sofre também 1d4 de dano perfurante sempre que Andar."
+        },
+        "slashing": {
+          "title": "Sangra Solto",
+          "text": "O alvo sofre 1d6 de dano persistente de sangramento, e a cura que receber diminui 5 enquanto sangrar."
+        },
+        "magic": {
+          "title": "Queima de Mana",
+          "text": "Se o alvo conjura magias, sofre dano igual ao dobro do ranque do seu espaço ou magia de maior ranque; senão, fica estupefato 1 até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h46",
+      "effects": {
+        "bludgeoning": {
+          "title": "Desarrumado",
+          "text": "O alvo fica desprevenido e sofre –2 de penalidade de circunstância em Reflexos até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Pico de Dor",
+          "text": "O alvo fica atordoado 1."
+        },
+        "slashing": {
+          "title": "Lâmina Torcida",
+          "text": "O ataque causa 1d6 de dano adicional, e o alvo fica desajeitado 1 até o fim do próximo turno dele."
+        },
+        "magic": {
+          "title": "Golpe Dissipador",
+          "text": "Um efeito de magia com duração no alvo (à sua escolha) termina, a menos que o ranque seja maior que metade do seu nível, arredondado para cima."
+        }
+      }
+    },
+    {
+      "id": "h47",
+      "effects": {
+        "bludgeoning": {
+          "title": "Pancada Feroz",
+          "text": "O ataque causa 2d6 de dano contundente adicional."
+        },
+        "piercing": {
+          "title": "Tiro Perfeito",
+          "text": "O ataque causa 2d6 de dano adicional de precisão."
+        },
+        "slashing": {
+          "title": "Talho Brutal",
+          "text": "O ataque causa 2d6 de dano cortante adicional."
+        },
+        "magic": {
+          "title": "Amplificado",
+          "text": "O ataque causa 2d6 de dano adicional do mesmo tipo."
+        }
+      }
+    },
+    {
+      "id": "h48",
+      "effects": {
+        "bludgeoning": {
+          "title": "Cabeça Zunindo",
+          "text": "O alvo fica ensurdecido e estupefato 1 até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Flecha no Joelho",
+          "text": "O alvo sofre –10 ft de penalidade de circunstância em todas as Velocidades até a arma ou munição ser retirada com uma ação de Interagir."
+        },
+        "slashing": {
+          "title": "Até o Cabo",
+          "text": "O alvo fica desprevenido e sofre 1d6 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Clarão e Estrondo",
+          "text": "O alvo fica cegado até o início do próximo turno dele e ensurdecido até o fim do próximo turno dele."
+        }
+      }
+    },
+    {
+      "id": "h49",
+      "effects": {
+        "bludgeoning": {
+          "title": "Quebra-Ossos",
+          "text": "O alvo precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou fica enfraquecido 2 e lento 1 até receber cura (enfraquecido 1 por 1 minuto num sucesso)."
+        },
+        "piercing": {
+          "title": "Ponto Fatal",
+          "text": "Se depois deste ataque o alvo tiver 10 Pontos de Vida ou menos por nível, ele precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou morre. Num sucesso, fica atordoado 1."
+        },
+        "slashing": {
+          "title": "Decapitação",
+          "text": "Se o alvo tem cabeça e, depois deste ataque, tiver 10 Pontos de Vida ou menos por nível, ele precisa passar num salvamento de Fortitude (sua CD de classe ou de magia), ou morre. Num sucesso, sofre 2d6 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Golpe Desintegrador",
+          "text": "Se este ataque deixar o alvo com 0 Pontos de Vida, ele vira cinzas. Senão, fica drenado 2."
+        }
+      }
+    },
+    {
+      "id": "h50",
+      "effects": {
+        "bludgeoning": {
+          "title": "Abala-Terra",
+          "text": "O alvo e cada criatura adjacente a ele precisam passar num salvamento de Reflexos (sua CD de classe ou de magia), ou ficam prostrados."
+        },
+        "piercing": {
+          "title": "Atravessou",
+          "text": "O ataque também acerta uma criatura logo atrás do alvo, em linha, que sofre os dados de dano da arma (sem dobrar)."
+        },
+        "slashing": {
+          "title": "Corte Amplo",
+          "text": "Cada inimigo adjacente ao alvo sofre dano igual aos dados de dano da arma (sem dobrar)."
+        },
+        "magic": {
+          "title": "Energia que Espalha",
+          "text": "Cada criatura adjacente ao alvo sofre dano igual ao número de dados de dano do ataque, do mesmo tipo."
+        }
+      }
+    },
+    {
+      "id": "h51",
+      "effects": {
+        "bludgeoning": {
+          "title": "Instável",
+          "text": "O alvo fica desprevenido até o fim do próximo turno dele."
+        },
+        "piercing": {
+          "title": "Ferroada",
+          "text": "O alvo sofre 1d4 de dano persistente de sangramento."
+        },
+        "slashing": {
+          "title": "Arranhão",
+          "text": "O alvo sofre 1d4 de dano persistente de sangramento."
+        },
+        "magic": {
+          "title": "Faísca",
+          "text": "O alvo sofre 1d4 de dano persistente do tipo do ataque."
+        }
+      }
+    },
+    {
+      "id": "h52",
+      "effects": {
+        "bludgeoning": {
+          "title": "Pancada Lendária",
+          "text": "O alvo fica atordoado 1, prostrado e é empurrado 10 ft para longe de você."
+        },
+        "piercing": {
+          "title": "Tiro Lendário",
+          "text": "Triplique os dados de dano da arma em vez de dobrá-los, e o alvo sofre 1d6 de dano persistente de sangramento."
+        },
+        "slashing": {
+          "title": "Corte Lendário",
+          "text": "Triplique os dados de dano da arma em vez de dobrá-los, e o alvo fica desprevenido até o fim do próximo turno dele."
+        },
+        "magic": {
+          "title": "Explosão Lendária",
+          "text": "Triplique os dados de dano em vez de dobrá-los, e o alvo fica ofuscado até o fim do próximo turno dele."
+        }
+      }
+    }
+  ]
+}

@@ -46,6 +46,7 @@ class DecksSettingTab extends PluginSettingTab {
       deckChoice(t('fumbleDeck'),'fumbleDeck','fumble');
     }
     new Setting(el).setName(t('showLog')).setDesc(t('showLogDesc')).addToggle(x=>x.setValue(s.log).onChange(v=>{s.log=v;p.changed();}));
+    new Setting(el).setName(t('defaultDecks')).setDesc(t('defaultDecksDesc')).addButton(b=>b.setButtonText('Português').onClick(()=>p.addDefaultDecks('pt'))).addButton(b=>b.setButtonText('English').onClick(()=>p.addDefaultDecks('en')));
     new Setting(el).setName(t('editDecks')).setDesc(t('editDecksDesc')).addButton(b=>b.setButtonText(t('openEditor')).setCta().onClick(()=>p.openEditor()));
   }
 }
@@ -54,12 +55,13 @@ class DecksSettingTab extends PluginSettingTab {
 class AtlasDecksPlugin extends Plugin {
   async onload(){
     const saved=await this.loadData();
-    this.data=DeckEngine.create(DEFAULT_DECKS,saved);
+    AD_LANG=obsidianLanguage();
+    this.data=DeckEngine.create(DEFAULT_DECK_SETS[AD_LANG],saved);
     this.settings={...SETTINGS_DEFAULTS,...(saved?.settings??{}),custom:{...SETTINGS_DEFAULTS.custom,...(saved?.settings?.custom??{})}};
     delete this.settings.lang;
     if(this.settings.rules==='paizo')this.settings.rules='natural';
-    AD_LANG=obsidianLanguage();
     this.queue=Promise.resolve();
+    if(this.replaceDemoDecks())this.changed();
     this.atlasButtons=new Map();
     this.buses=new Map();
     this.settingTab=new DecksSettingTab(this.app,this);
@@ -134,6 +136,34 @@ class AtlasDecksPlugin extends Plugin {
       }
     }catch(e){console.error('Atlas Decks: log do Atlas',e);}
     try{this.app.plugins?.plugins?.['log-da-mesa']?.api?.add({kind:'action',who:deck.name,text:lines.join(' | ')});}catch(e){console.error('Atlas Decks: Log da Mesa',e);}
+  }
+  /** Até a 0.4.0 vinham dois baralhos curtos de demonstração: troca-os pelos baralhos completos no idioma do Obsidian. */
+  replaceDemoDecks(){
+    const swaps={'pf2e-hit-demo':0,'pf2e-fumble-demo':1};
+    let changed=false;
+    this.data.decks=this.data.decks.map(d=>{
+      if(!(d.id in swaps))return d;
+      const next=DeckEngine.validate(DEFAULT_DECK_SETS[AD_LANG][swaps[d.id]]);
+      if(this.data.decks.some(x=>x.id===next.id))return d;
+      delete this.data.states[d.id];
+      this.data.states[next.id]=DeckEngine.fresh(next);
+      for(const key of ['hitDeck','fumbleDeck'])if(this.settings[key]===d.id)this.settings[key]=next.id;
+      if(this.data.active===d.id)this.data.active=next.id;
+      changed=true;
+      return next;
+    });
+    return changed;
+  }
+  /** Adiciona (ou restaura ao original) os baralhos padrão de um idioma. */
+  addDefaultDecks(lang){
+    const decks=[...this.data.decks];
+    for(const raw of DEFAULT_DECK_SETS[lang]){
+      const i=decks.findIndex(d=>d.id===raw.id);
+      const deck=DeckEngine.validate(raw);if(i>=0)decks[i]=deck;else decks.push(deck);
+    }
+    this.saveDecks(decks);
+    new Notice(t('defaultDecksDone'));
+    this.settingTab?.display();
   }
   /** O baralho de acertos ou de falhas: o escolhido nas configurações, ou o primeiro desse tipo. */
   autoDeck(kind){
