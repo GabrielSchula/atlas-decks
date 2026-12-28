@@ -41,7 +41,7 @@ Open them from the ⚙ in the menu or from *Settings → Atlas Decks*.
   - **No automation**: the deck only opens from the tray button.
 - **Hit deck / Fumble deck**: which deck opens in each case.
 - **Show in the log**: posts the card to the Atlas online table log, which players can also see.
-- **Edit decks**: opens the editor.
+- **Change decks**: opens the editor.
 
 The interface language follows Obsidian's: Portuguese when Obsidian is in Portuguese, English otherwise.
 
