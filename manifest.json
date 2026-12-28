@@ -3,7 +3,7 @@
   "name": "Atlas Decks",
   "version": "0.4.0",
   "minAppVersion": "1.8.7",
-  "description": "Baralho de acertos e falhas críticas para o Atlas VTT: botão na bandeja, carta sobre o mapa com animação de jogo de cartas, editor de baralhos e ativação automática no 20/1 natural.",
+  "description": "Critical hit and critical fumble deck for Atlas VTT: tray button, a 3D deck over the map with a card-flip animation, a deck editor and natural 20/1 auto-trigger.",
   "author": "GabrielSchula",
   "authorUrl": "https://github.com/GabrielSchula",
   "isDesktopOnly": true

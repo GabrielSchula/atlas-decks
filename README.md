@@ -1,141 +1,109 @@
 # Atlas Decks
 
-*[English below](#english)*
+A **critical hit and critical fumble deck** for the Atlas VTT plugin in Obsidian. A button in the Atlas tray brings the deck up over the map. You click the deck to draw a card, and it flips with a card-game animation, in the style of Yu-Gi-Oh or Gwent. Optionally, the deck appears by itself when someone rolls a natural 20 or a natural 1 on an attack.
 
-Baralho de **acertos e falhas críticas** para o Atlas VTT no Obsidian. Um botão na bandeja do Atlas abre o baralho sobre o mapa. Para puxar uma carta, você clica no baralho, e ela vira com uma animação de jogo de cartas, no estilo de Yu-Gi-Oh e Gwent. Se você quiser, o baralho também aparece sozinho quando alguém tira 20 ou 1 natural num ataque.
+![Drawing a card](docs/draw.gif)
 
-![Puxando uma carta](docs/draw.gif)
+## Purpose
 
-## Objetivo
+I built this plugin for my own **Pathfinder 2e (Remaster)** table, which plays Age of Ashes on Atlas VTT. I wanted a critical to feel like a moment at the table: the deck shows up on screen, everyone waits, the card comes out and flips. Writing the effect down in a side panel doesn't have that.
 
-Fiz este plugin para a minha mesa de **Pathfinder 2e (Remaster)**, que joga a Era das Cinzas no Atlas VTT. Eu queria que um crítico fosse um momento da sessão: o baralho aparece na tela, todo mundo espera, a carta sai e vira. Anotar o efeito numa aba lateral não tem essa graça.
+The engine works with any system. A deck is just a list of cards with one or more effect types, and you can build your own in the editor.
 
-O motor serve para qualquer sistema. Um baralho é só uma lista de cartas com um ou mais tipos de efeito, e você monta o seu no editor.
+## About this project
 
-## Sobre o projeto
+- **Open source** ([MIT license](LICENSE)): use it, change it and share it freely.
+- **Vibe coded**: written in conversation with an AI (Claude) and tested at my table. It works for me, but it has not had the review a professional project would get. If something breaks, please open an issue or send a pull request.
+- It started as a personal tool. I'm sharing it because it might be useful to other people.
 
-- **Projeto aberto** ([licença MIT](LICENSE)): use, mude e redistribua à vontade.
-- **Feito com vibe coding**: escrito em conversa com IA (Claude) e testado na minha mesa. Funciona para mim, mas não passou pela revisão que um projeto profissional teria. Se algo quebrar, abra uma *issue* ou mande um *pull request*.
-- Nasceu para uso pessoal. Compartilho porque pode servir a mais gente.
-
-## O que ele faz
+## Features
 
 | | |
 |---|---|
-| ![Menu da bandeja](docs/menu.png) | **Bandeja do Atlas**: escolha *Acertos críticos* ou *Falhas críticas* e veja quantas cartas restam. O menu também tem *Reembaralhar*, o *Descarte* (rever as cartas que já saíram e mostrar de novo) e a ⚙ das configurações. |
-| ![Baralho 3D](docs/deck.png) | **Mesa sobre o mapa**: o baralho fica no centro, em ângulo e com espessura, e um reflexo da carta sobe. A carta real só sai quando você clica. |
-| ![Carta revelada](docs/card.png) | **Carta**: sai de costas, endireita e vira com clarão e faíscas. Na falha, a carta treme. A frente mostra o efeito de cada tipo (por exemplo, contundente, perfurante, cortante e magia). Ela fecha com um clique, um clique fora ou Esc. |
+| ![Tray menu](docs/menu.png) | **Atlas tray**: pick *Critical hits* or *Critical fumbles* and see how many cards are left. The menu also has *Reshuffle*, the *Discard* pile (review the cards that came out and show one again) and a ⚙ for the settings. |
+| ![3D deck](docs/deck.png) | **Table over the map**: the deck sits in the centre, angled and with thickness, and a ghost of the next card rises from it. The real card only comes out when you click. |
+| ![Revealed card](docs/card.png) | **Card**: it comes out face down, straightens and flips with a flash and sparks. A fumble card shakes. The front shows the effect for each type (for example bludgeoning, piercing, slashing and magic). Close it with a click on the card, a click outside or Esc. |
 
-![Editor de baralhos](docs/editor.png)
+![Deck editor](docs/editor.png)
 
-**Editor de baralhos**: crie, duplique e apague baralhos, e importe ou exporte JSON. Escolha o nome, o subtítulo e o tema (dourado, vermelho, azul ou violeta). No baralho você adiciona, renomeia e tira tipos de efeito. Nas cartas você adiciona, duplica, reordena, apaga e busca, e escreve o título e o efeito de cada tipo.
+**Deck editor**: create, duplicate and delete decks, and import or export JSON. Set each deck's name, subtitle and theme (gold, red, blue or violet). Within a deck, add, rename and remove effect types. For cards, add, duplicate, reorder, delete and search them, and write a title and effect for each type.
 
-### Configurações
+The screenshots show the interface in Portuguese. It switches to English when Obsidian is in English.
 
-Abra pela ⚙ ou em *Configurações → Atlas Decks*.
+### Settings
 
-- **Repetir cartas**: o baralho nunca acaba. Quando todas as cartas saíram, ele embaralha de novo.
-- **Regras para ativar o baralho**:
-  - **Crítico natural**: só vale quando o d20 do ataque cai em 20 natural (abre o baralho de acertos) ou em 1 natural (abre o de falhas).
-  - **Regras customizadas**: usa o grau de sucesso do PF2e, em que passar ou errar a CA por 10 também é crítico. Você escolhe acertos e/ou falhas, só 20/1 natural ou não, e de quem são as rolagens: todos, só jogadores ou só inimigos.
-  - **Sem automação**: o baralho só abre pelo botão.
-- **Baralho dos acertos / das falhas**: qual baralho abre em cada caso.
-- **Mostrar no log**: escreve a carta no log da mesa online do Atlas, que os jogadores também veem.
-- **Alterar baralhos**: abre o editor.
+Open them from the ⚙ in the menu or from *Settings → Atlas Decks*.
 
-O idioma segue o do Obsidian: português se ele estiver em português, inglês nos outros idiomas.
+- **Repeat cards**: the deck never runs out. Once every card has been drawn, it reshuffles.
+- **Trigger rules**:
+  - **Natural critical**: only counts when the attack's d20 lands on a natural 20 (opens the hit deck) or a natural 1 (opens the fumble deck).
+  - **Custom rules**: uses the PF2e degrees of success, where beating or missing the AC by 10 also counts as a critical. You choose hits and/or fumbles, naturals only or not, and whose rolls count: everyone, players only or enemies only.
+  - **No automation**: the deck only opens from the tray button.
+- **Hit deck / Fumble deck**: which deck opens in each case.
+- **Show in the log**: posts the card to the Atlas online table log, which players can also see.
+- **Edit decks**: opens the editor.
 
-## Instalação
+The interface language follows Obsidian's: Portuguese when Obsidian is in Portuguese, English otherwise.
 
-**Requisitos:** Obsidian 1.8.7 ou mais novo, no computador (não funciona no celular), com o plugin **Atlas VTT** instalado.
+## Installation
+
+**Requirements:** Obsidian 1.8.7 or newer, on desktop (it does not work on mobile), with the **Atlas VTT** plugin installed.
 
 ### Manual
-1. Baixe `main.js`, `manifest.json` e `styles.css` da [última versão](../../releases/latest) ou da raiz deste repositório.
-2. Coloque os três arquivos em `<seu cofre>/.obsidian/plugins/atlas-decks/`.
-3. Reabra o Obsidian e ative **Atlas Decks** em *Configurações → Plugins da comunidade*.
+1. Download `main.js`, `manifest.json` and `styles.css` from the [latest release](../../releases/latest).
+2. Put the three files in `<your vault>/.obsidian/plugins/atlas-decks/`.
+3. Reopen Obsidian and enable **Atlas Decks** under *Settings → Community plugins*.
 
-### Com o BRAT
-No plugin [BRAT](https://github.com/TfTHacker/obsidian42-brat), use *Add beta plugin* com `GabrielSchula/atlas-decks`.
+### With BRAT
+In the [BRAT](https://github.com/TfTHacker/obsidian42-brat) plugin, use *Add beta plugin* with `GabrielSchula/atlas-decks`.
 
-## Como a automação reconhece um ataque
+## How the automation recognises an attack
 
-O plugin lê as rolagens do Atlas (o evento `dice-rolled`). Uma rolagem conta como ataque quando tem **um d20** e **uma CA de alvo marcada**. Essa CA vem do campo de alvo do Tabletop QoL, usado também pelo meu [fork do Atlas VTT Connect](https://github.com/GabrielSchula/atlas-vtt-connect) e por plugins de "ataque com alvo". Salvamentos, perícias, iniciativa e dano não contam. Uma rolagem de d20 sem alvo marcado não abre o baralho; nesse caso use o botão da bandeja.
+The plugin listens to Atlas rolls (the `dice-rolled` event). A roll counts as an attack when it has **one d20** and **a marked target AC**. That AC comes from the Tabletop QoL target field, which is also used by my [Atlas VTT Connect fork](https://github.com/GabrielSchula/atlas-vtt-connect) and by "attack with target" plugins. Saves, skill checks, initiative and damage are ignored. A d20 roll without a marked target does not open the deck; in that case, use the tray button.
 
-Nas regras customizadas, "jogador" é o token do tipo personagem, ou com ficha numa pasta `characters/` ou `players/`.
+In the custom rules, a "player" is a character-type token, or a token whose sheet sits in a `characters/` or `players/` folder.
 
-## Cartas e direitos autorais
+## Cards and copyright
 
-As cartas que vêm junto são **efeitos caseiros de demonstração**, escritos para este projeto. Elas **não** são o *Critical Hit Deck* nem o *Critical Fumble Deck* da Paizo. Se você tem os baralhos oficiais, pode digitar as suas cartas no editor para uso pessoal. Só não publique o texto oficial.
+The bundled cards are **homemade demo effects** written for this project. They are **not** Paizo's *Critical Hit Deck* or *Critical Fumble Deck*. If you own the official decks, you can type your cards into the editor for personal use. Please don't publish the official text.
 
-Este projeto é independente e **não tem ligação** com a Paizo Inc. nem com os autores do Atlas VTT. Pathfinder é marca registrada da Paizo Inc.
+This is an independent project and is **not affiliated** with Paizo Inc. or the authors of Atlas VTT. Pathfinder is a trademark of Paizo Inc.
 
-## Para quem quer mexer no código
+## Development
 
-Não há etapa de compilação complexa nem dependências. O código fica em `src/`, e o `node build.mjs` junta tudo em `main.js`, que é o arquivo que o Obsidian carrega.
+There is no real build step and there are no dependencies. The code lives in `src/`, and `node build.mjs` joins it into `main.js`, which is the file Obsidian loads.
 
 ```
-src/engine.js    motor: validar, embaralhar, puxar, descartar
-src/defaults.js  baralhos de demonstração
-src/i18n.js      textos em português e inglês
-src/rules.js     quando uma rolagem abre o baralho
-src/ui.js        menu da bandeja e mesa com a animação
-src/editor.js    editor de baralhos
-src/plugin.js    plugin do Obsidian: configurações, Atlas, log
-styles.css       visual e animações
-examples/        baralhos de exemplo em JSON
+src/engine.js    engine: validate, shuffle, draw, discard
+src/defaults.js  demo decks
+src/i18n.js      Portuguese and English strings
+src/rules.js     when a roll opens the deck
+src/ui.js        tray menu and the table with the animation
+src/editor.js    deck editor
+src/plugin.js    Obsidian plugin: settings, Atlas, log
+styles.css       look and animations
+examples/        example decks in JSON
 ```
 
-Testes: `node tests/test-engine.cjs` e `node tests/test-rules.cjs`.
+Tests: `node tests/test-engine.cjs` and `node tests/test-rules.cjs`.
 
-### Formato do baralho (JSON)
+### Deck format (JSON)
 
 ```json
 {
   "schemaVersion": 1,
-  "id": "meu-baralho",
-  "name": "Acertos críticos",
-  "subtitle": "Minha mesa",
+  "id": "my-deck",
+  "name": "Critical hits",
+  "subtitle": "My table",
   "theme": "gold",
-  "categories": [{ "id": "melee", "name": "Corpo a corpo" }, { "id": "magic", "name": "Magia" }],
+  "categories": [{ "id": "melee", "name": "Melee" }, { "id": "magic", "name": "Magic" }],
   "cards": [
     { "id": "c1", "effects": {
-      "melee": { "title": "Golpe certeiro", "text": "O alvo fica desprevenido até o fim do próximo turno dele." },
-      "magic": { "title": "Eco arcano", "text": "O alvo fica atordoado 1." }
+      "melee": { "title": "Clean strike", "text": "The target is off-guard until the end of its next turn." },
+      "magic": { "title": "Arcane echo", "text": "The target is stunned 1." }
     } }
   ]
 }
 ```
 
-Temas: `gold`, `red`, `blue` e `violet`. O baralho é de falhas quando o id ou o nome tem "fumble" ou "falha" (ou, sem isso, quando o tema é `red`); senão é de acertos.
-
----
-
-## English
-
-**Atlas Decks** is a critical hit and critical fumble deck for Atlas VTT in Obsidian. A button in the Atlas tray brings up the deck over the map. You click the deck to draw a card, and it flips with a card-game animation (think Yu-Gi-Oh or Gwent). Optionally, the deck appears by itself when someone rolls a natural 20 or a natural 1 on an attack.
-
-**Why:** I built it for my own **Pathfinder 2e (Remaster)** table, which plays Age of Ashes on Atlas VTT. I wanted a crit to feel like a moment at the table. The engine is system-agnostic, and you can build any deck in the editor.
-
-**About:** this is an open project (MIT) and it was **vibe coded**: written in conversation with an AI (Claude) and tested at my table. It works for me, but it has not had a professional review. Issues and pull requests are welcome.
-
-**Features:**
-- Tray menu with draws remaining, reshuffle and discard history.
-- 3D deck at the centre of the map. The card only comes out when you click.
-- Flip animation, and a card front that shows one effect per damage type.
-- Deck editor, with JSON import and export.
-
-**Settings:**
-- **Repeat cards**: the deck never runs out and reshuffles when it is empty.
-- **Trigger rules**:
-  - **Natural critical**: natural 20 or natural 1 on an attack only.
-  - **Custom**: PF2e degrees of success, with filters for hits and fumbles, naturals only, and players or enemies.
-  - **No automation.**
-- **Show in the log**: posts each card to the Atlas online table log.
-
-The interface follows Obsidian's language: Portuguese or English.
-
-**Install:** copy `main.js`, `manifest.json` and `styles.css` into `.obsidian/plugins/atlas-decks/`, or add `GabrielSchula/atlas-decks` with BRAT. It needs Obsidian 1.8.7+ (desktop) and the Atlas VTT plugin.
-
-**Attack detection:** a roll counts as an attack when it has one d20 and a marked target AC (the Tabletop QoL target field, also used by the Atlas VTT Connect fork). Saves, skills, initiative and damage are ignored.
-
-**Cards and copyright:** the bundled cards are homemade demo effects, **not** Paizo's Critical Hit or Critical Fumble Deck. Do not publish official card text. This project is not affiliated with Paizo Inc. or the Atlas VTT authors. Pathfinder is a trademark of Paizo Inc.
+Themes: `gold`, `red`, `blue` and `violet`. A deck counts as a fumble deck when its id or name contains "fumble" or "falha" (or, failing that, when its theme is `red`); otherwise it is a hit deck.
